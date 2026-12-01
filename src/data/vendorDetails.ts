@@ -2227,9 +2227,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Salesforce', 'Microsoft Teams', 'Workday', 'BambooHR', 'Zoom', 'Okta'],
     news: [
-      { headline: 'Absorb LMS launches Absorb Pinpoint AI to surface relevant content at the moment of need within the workflow', date: 'Feb 2026', source: 'Absorb Software Newsroom' },
-      { headline: 'Absorb LMS wins Brandon Hall Gold Excellence Award for Best Advance in Learning Management Technology', date: 'Oct 2025', source: 'Brandon Hall Group' },
-      { headline: 'Absorb LMS expands intelligent reporting suite with predictive completion and compliance gap analysis', date: 'Jan 2026', source: 'Absorb Blog' },
+      { headline: 'Absorb Software launches Absorb Aura, a system of specialized AI agents for learning and performance', date: 'May 2026', source: 'GlobeNewswire' },
     ],
   },
 
@@ -2245,13 +2243,13 @@ export const vendorDetails: Record<string, VendorDetail> = {
     idealCustomer: {
       size: '500–20,000 employees',
       industries: ['Healthcare', 'Financial Services', 'Technology', 'Retail'],
-      useCase: 'SAP-ecosystem organisations needing rapid-deployment compliance and onboarding training with pre-built content',
+      useCase: 'Organisations needing rapid-deployment compliance and onboarding training with pre-built content',
     },
     integrations: ['SAP SuccessFactors', 'Salesforce', 'Microsoft Teams', 'Workday', 'Okta', 'Zoom'],
     news: [
       { headline: 'Litmos names 2026 Lenny Award winners at DevLearn', date: 'Nov 2026', source: 'Business Wire' },
       { headline: 'Litmos launches certification program with Certified Administrator credentials', date: 'Oct 2026', source: 'Litmos' },
-      { headline: 'SAP Litmos deepens integration with SAP SuccessFactors for seamless talent and learning data synchronisation', date: 'Mar 2026', source: 'SAP Newsroom' },
+      { headline: 'Litmos appoints Eric Vermillion as CEO; company has been owned by Francisco Partners since its 2022 carve-out from SAP', date: 'Feb 2026', source: 'Litmos' },
     ],
   },
 
@@ -2271,9 +2269,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'Microsoft Teams', 'Salesforce', 'Workday', 'BambooHR', 'Zoom'],
     news: [
-      { headline: '360Learning launches AI-powered Learning Needs Analysis to turn skill gaps into course briefs automatically', date: 'Feb 2026', source: '360Learning Newsroom' },
-      { headline: '360Learning raises $50M Series C extension to accelerate US market growth following European success', date: 'Jan 2026', source: 'TechCrunch' },
-      { headline: '360Learning surpasses 2,000 enterprise customers with 70% using collaborative course authoring monthly', date: 'Mar 2026', source: '360Learning Blog' },
+      { headline: '360Learning launches AI Companion, an AI learning partner for L&D teams', date: 'Oct 2025', source: 'Business Wire' },
     ],
   },
 
@@ -2294,8 +2290,6 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Microsoft Teams', 'Workday', 'SAP SuccessFactors', 'Cornerstone', 'Degreed', 'Okta'],
     news: [
       { headline: 'LinkedIn and Adobe launch AI Essentials for Marketers courses on LinkedIn Learning', date: 'Jun 2026', source: 'Social Media Today' },
-      { headline: 'LinkedIn Learning reaches 1 billion course completions milestone and adds 5,000 new AI skill courses', date: 'Feb 2026', source: 'LinkedIn Newsroom' },
-      { headline: 'LinkedIn Learning expands integration with Microsoft Copilot for just-in-time learning suggestions in workflow', date: 'Mar 2026', source: 'Microsoft Blog' },
     ],
   },
 
@@ -2316,7 +2310,6 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['LinkedIn Learning', 'Coursera', 'Cornerstone', 'Workday', 'Microsoft Teams', 'Udemy Business'],
     news: [
       { headline: 'Degreed launches AI agents that build personalized pathways and audit learning catalogs', date: 'Oct 2026', source: 'Business Wire' },
-      { headline: 'Degreed raises $100M Series D to expand skills-based learning platform into 30 new enterprise accounts', date: 'Mar 2026', source: 'Business Wire' },
       { headline: 'Degreed named a Strategic Leader in the 2026 Fosway 9-Grid for Learning Systems for fourth year running', date: 'Apr 2026', source: 'Business Wire' },
     ],
   },
@@ -2337,9 +2330,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Salesforce', 'Microsoft Teams', 'Slack', 'Zoom', 'Gong', 'HubSpot'],
     news: [
-      { headline: 'Seismic Learning rebrands from Lessonly and launches AI Sales Coach for real-time rep feedback on pitches', date: 'Oct 2025', source: 'Seismic Newsroom' },
-      { headline: 'Seismic Learning integrates with Gong to trigger learning content recommendations based on recorded call performance', date: 'Jan 2026', source: 'Seismic Blog' },
-      { headline: 'Seismic Learning reaches 2,200 enterprise customers with revenue enablement tying directly to quota attainment', date: 'Feb 2026', source: 'Seismic Newsroom' },
+      { headline: 'Seismic completes merger with Highspot; combined company reports 2,500 customers and 3.5M users', date: 'Aug 2026', source: 'Permira' },
     ],
   },
 
@@ -2359,9 +2350,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['BambooHR', 'ADP', 'Workday', 'Microsoft Teams', 'Zoom', 'Google Workspace'],
     news: [
-      { headline: 'Bridge LMS launches Career Development module to connect learning completion to internal mobility pathways', date: 'Jan 2026', source: 'Bridge Blog' },
-      { headline: 'Bridge LMS adds AI-assisted skill gap analysis linked directly to course recommendations and review cycles', date: 'Feb 2026', source: 'Bridge Newsroom' },
-      { headline: 'Bridge LMS parent Instructure reports 25% growth in Bridge customer base following renewed focus on workforce L&D', date: 'Mar 2026', source: 'Instructure Investor Relations' },
+      { headline: 'Bridge partners with Skillsoft on two integrated compliance training bundles', date: 'Mar 2026', source: 'Training Industry' },
     ],
   },
 
