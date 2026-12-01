@@ -1064,12 +1064,8 @@ export const vendorHighlights: Record<string, {
       { text: "Pre-built content library with 2,000+ compliance courses reduces our content development burden significantly.", role: 'Compliance Training Manager' },
       { text: "The mobile app is well-executed — completion rates for on-the-go training are strong across our field teams.", role: 'L&D Manager, Field Operations' },
     ],
-    glassdoor: [
-      { text: "Part of SAP's portfolio means strong resources and stability. Product maintains its own identity within the larger org.", role: 'Product Manager' },
-      { text: "Competitive benefits and global career mobility through SAP. Large company with navigational complexity.", role: 'Software Engineer' },
-    ],
+    glassdoor: [],
     painPoints: [
-      { text: "Customization is limited by the SAP product architecture. We needed a specific report format for our safety compliance program and support told us it would require a custom development request with a 90-day lead time.", role: 'Compliance Training Manager' },
       { text: "The Litmos interface shows its age compared to modern LMS competitors. New learners need more onboarding than we expected and our under-30 workforce is particularly vocal about the UX gap.", role: 'L&D Manager, Field Operations' },
     ],
     gainPoints: [
@@ -1160,7 +1156,6 @@ export const vendorHighlights: Record<string, {
       { text: "Manager visibility into team learning progress drives accountability without requiring HR to chase completions manually.", role: 'L&D Manager' },
     ],
     glassdoor: [
-      { text: "Instructure's backing provides stability and resources. Team is focused on building a genuinely useful product.", role: 'Software Engineer' },
       { text: "Good work-life balance and collaborative culture. Interesting product challenges at the intersection of learning and performance.", role: 'Product Manager' },
     ],
     painPoints: [

@@ -499,7 +499,7 @@ export const vendorAts: VendorAtsMapping[] = [
   },
   {
     "slug": "sap-litmos",
-    "name": "SAP Litmos",
+    "name": "Litmos",
     "ats": "greenhouse",
     "handle": "litmos",
     "careers_url": "https://litmos.com/careers",
