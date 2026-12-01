@@ -110,8 +110,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'Salesforce', 'ServiceNow', 'Microsoft Teams', 'Okta', 'ADP'],
     news: [
-      { headline: 'Workday named a Leader in the inaugural Gartner Magic Quadrant for Workforce Management', date: 'Sep 2026', source: 'Workday Newsroom' },
-      { headline: 'Workday Q2 FY27 revenue up 13% to $2.65B; AI drives 25%+ of new ACV across 5,500 customers', date: 'Aug 2026', source: 'Workday Investor Relations' },
+      { headline: 'Workday and The Josh Bersin Company bring the Galileo research agent to Sana', date: 'Nov 2026', source: 'Workday Investor Relations' },
+      { headline: 'Workday Q3 FY27 revenue up 11.2% to $2.705B; subscription revenue up 12.8%', date: 'Nov 2026', source: 'Workday (SEC 8-K)' },
       { headline: 'Sana from Workday named a 2026 Top HR Product of the Year by HR Executive and HR Tech', date: 'Sep 2026', source: 'GlobeNewswire' },
     ],
     financialHealth: {
@@ -177,8 +177,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'GitHub', 'Google Workspace', 'Salesforce', 'QuickBooks', 'Okta'],
     news: [
-      { headline: 'Rippling launches AI Spend Console, tying employee AI token spend to business output', date: 'Aug 2026', source: 'CPA Practice Advisor' },
-      { headline: 'Rippling launches Data Cloud to bring AI-powered BI to workforce and operational data', date: 'Jun 2026', source: 'TechCrunch' },
+      { headline: 'Rippling launches AI Lab in Bengaluru as India headcount nears 2,500', date: 'Sep 2026', source: 'Business Wire India' },
+      { headline: 'Rippling opens 132,693 sq ft New York City office, nearly doubling its NYC footprint', date: 'Oct 2026', source: 'Business Wire' },
       { headline: 'Rippling launches Helpdesk, agentic IT support that resolves tickets on arrival', date: 'Aug 2026', source: 'Rippling' },
     ],
     financialHealth: {
@@ -242,7 +242,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'BambooHR partners with Turn to deliver native AI-driven background checks via TurnOS', date: 'Apr 2026', source: 'GlobeNewswire' },
       { headline: 'BambooHR launches Broker Partner Program to help benefits brokers extend value through modern HR tech', date: 'Apr 2026', source: 'GlobeNewswire' },
-      { headline: 'BambooHR partners with Gusto to offer seamless payroll migration for growing companies', date: 'Mar 2026', source: 'HR Tech Insider' },
+      { headline: 'BambooHR partners with Employee Navigator to sync benefit deductions with payroll', date: 'Oct 2026', source: 'BambooHR' },
     ],
     financialHealth: {
       fundingStage: 'Private (Venture-backed)',
@@ -306,8 +306,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Microsoft Teams', 'Salesforce', 'ADP', 'ServiceNow', 'Workato', 'Kronos (legacy)'],
     news: [
       { headline: 'UKG named a Leader in the inaugural Gartner Magic Quadrant for Workforce Management', date: 'Sep 2026', source: 'TechRSeries' },
-      { headline: 'UKG cuts 950 jobs — 6% of workforce — as AI-driven restructuring hits frontline and Canadian staff', date: 'Apr 2026', source: 'HR Executive' },
-      { headline: 'UKG acquires workforce analytics firm Immedis to strengthen global payroll intelligence', date: 'Mar 2026', source: 'Business Wire' },
+      { headline: 'UKG unveils frontline AI to flag hiring gaps, speed HR support and catch payroll errors', date: 'Oct 2026', source: 'Business Wire' },
+      { headline: 'UKG names former Blue Yonder CMO Patricia Harris as Chief Marketing Officer', date: 'Nov 2026', source: 'MarTech360' },
     ],
     financialHealth: {
       fundingStage: 'Private (PE-backed: Hellman & Friedman, Blackstone)',
@@ -348,9 +348,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Workday', 'SAP SuccessFactors', 'Oracle HCM', 'QuickBooks', 'Microsoft Teams', 'Salesforce'],
     news: [
-      { headline: 'ADP reports Q3 FY2026 results — revenue up 7% to $5.9B, EPS $3.37 beats; FY guidance raised', date: 'Apr 2026', source: 'ADP Investor Relations' },
+      { headline: 'ADP acquires ZenBusiness, adding AI-powered business formation and compliance for SMBs', date: 'Nov 2026', source: 'ADP' },
       { headline: 'ADP DataCloud Talent and Compensation Benchmarks named a 2026 Top HR Product of the Year', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'ADP closes FY2026 with revenue up 7% to $21.9B; Q4 adjusted EPS up 17% as AI lifts margins', date: 'Jul 2026', source: 'ADP Investor Relations' },
+      { headline: 'ADP Q1 FY27 revenue up 6% to $5.5B, adjusted EPS up 13% to $2.82; full-year outlook raised', date: 'Oct 2026', source: 'ADP (SEC 8-K)' },
     ],
     financialHealth: {
       fundingStage: 'Public (NASDAQ: ADP)',
@@ -411,7 +411,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['SAP S/4HANA', 'Microsoft Teams', 'Concur', 'Qualtrics', 'ServiceNow', 'Okta'],
     news: [
       { headline: 'SAP unveils autonomous HCM and new Joule HR assistants at Sapphire 2026', date: 'May 2026', source: 'SAP News' },
-      { headline: 'SAP SuccessFactors 1H 2026 release expands agentic AI suite-wide and adds EU pay transparency reporting tools', date: 'Apr 2026', source: 'SAP News Center' },
+      { headline: 'SAP agrees to acquire TechWolf to add live skills data to SuccessFactors and Joule', date: 'Oct 2026', source: 'CIO' },
       { headline: 'SmartRecruiters now integrated with SAP SuccessFactors with single login, unified navigation, and aligned data', date: 'Apr 2026', source: 'SAP News Center' },
     ],
     financialHealth: {
@@ -456,7 +456,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Oracle ERP Cloud', 'Salesforce', 'Microsoft Teams', 'Taleo', 'ServiceNow', 'Okta'],
     news: [
       { headline: 'Oracle launches Fusion Agentic Applications for HR — 1,000+ AI agents now embedded across HCM at no extra cost', date: 'Apr 2026', source: 'UC Today' },
-      { headline: 'Oracle announces deep integration between HCM Cloud and Oracle Analytics Cloud for workforce insights', date: 'Mar 2026', source: 'Oracle Newsroom' },
+      { headline: 'Oracle launches agentic HR apps in Fusion Cloud HCM for planning, recruiting and payroll', date: 'Oct 2026', source: 'IT Brief UK' },
       { headline: 'Oracle Workforce Operations Command Center named a 2026 Top HR Product of the Year', date: 'Sep 2026', source: 'GlobeNewswire' },
     ],
     financialHealth: {
@@ -498,9 +498,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Microsoft Teams', 'Workato', 'PowerBI', 'Salesforce', 'Okta', 'ADP'],
     news: [
-      { headline: 'Dayforce launches Co-Pilot, an AI assistant for managers to handle schedule exceptions in real time', date: 'Feb 2026', source: 'Dayforce Newsroom' },
+      { headline: 'Dayforce unveils Agentic HCM Platform with Ask Dayforce, AI agents and a Marketplace', date: 'Oct 2026', source: 'GlobeNewswire' },
       { headline: "Dayforce named a Leader in Gartner's first WFM Magic Quadrant, highest for Ability to Execute", date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'Canadian federal government awards Dayforce $350M contract to replace troubled Phoenix payroll system', date: 'Apr 2026', source: 'Globe and Mail' },
+      { headline: 'Dayforce and Deloitte form strategic alliance for HR and payroll transformation', date: 'Oct 2026', source: 'TechIntelPro' },
     ],
     financialHealth: {
       fundingStage: 'Private (PE: Thoma Bravo — acquired Feb 2026, $12.3B)',
@@ -560,9 +560,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['QuickBooks', 'Xero', 'Indeed', 'Microsoft 365', 'Google Workspace', 'Clover'],
     news: [
-      { headline: 'Paychex launches AI-powered HR Advisor to give small business owners instant compliance guidance', date: 'Feb 2026', source: 'Paychex Newsroom' },
+      { headline: 'SixFifty, a Paychex company, launches an agentic HR compliance specialist', date: 'Oct 2026', source: 'HR Dive' },
       { headline: 'Paychex WISE named a 2026 Top HR Product of the Year by HR Executive and HR Tech', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'Paychex declares 10% dividend hike to $1.19/share — fifth consecutive double-digit raise', date: 'May 2026', source: 'Paychex IR' },
+      { headline: 'Paychex Q1 FY27 revenue up 6% to $1.63B; PEO and Insurance outlook raised', date: 'Sep 2026', source: 'GlobeNewswire' },
     ],
     financialHealth: {
       fundingStage: 'Public (NASDAQ: PAYX)',
@@ -646,9 +646,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Microsoft Teams', 'Slack', 'SAP', 'Salesforce', 'Workato', 'Zoho'],
     news: [
-      { headline: 'Darwinbox launches Cortex, an AI-native HCM rebuilt around a live organizational Context Graph', date: 'Aug 2026', source: 'People Matters' },
+      { headline: 'Darwinbox ranked a top-two HCM vendor for Applied AI in Gartner 2026 Critical Capabilities', date: 'Sep 2026', source: 'Business Wire India' },
       { headline: "Ontario Teachers' Venture Growth adds to its Darwinbox stake via a secondary share purchase", date: 'Sep 2026', source: 'Inc42' },
-      { headline: 'Darwinbox raises $40M from Ontario Teachers to accelerate North America expansion and AI features', date: 'Apr 2026', source: 'Outlook Business' },
+      { headline: 'Darwinbox launches Claude connector exposing 280+ HR tools across the employee lifecycle', date: 'Nov 2026', source: 'Business Wire India' },
     ],
     financialHealth: {
       fundingStage: 'Private (Series D)',
@@ -736,9 +736,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'LinkedIn', 'Workday', 'BambooHR', 'HireEZ', 'DocuSign'],
     news: [
-      { headline: 'Greenhouse ships six AI features for structured hiring — Analytics Agent, Notetaker, MCP', date: 'Jun 2026', source: 'PR Newswire' },
+      { headline: 'Greenhouse releases a Claude plugin so recruiters can work candidates and roles inside Claude', date: 'Oct 2026', source: 'Greenhouse Newsroom' },
       { headline: 'Greenhouse Real Talent named a 2026 Top HR Product of the Year by HR Executive and HR Tech', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'Greenhouse CEO Daniel Chait argues AI interviews could make the resume obsolete', date: 'Aug 2026', source: 'Forbes' },
+      { headline: 'Greenhouse launches Orchestrated Hiring Ecosystem linking sourcing, AI interviews and ATS', date: 'Oct 2026', source: 'Greenhouse Newsroom' },
     ],
     financialHealth: {
       fundingStage: 'Private (Venture-backed)',
@@ -859,8 +859,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Workday', 'SAP SuccessFactors', 'LinkedIn', 'Microsoft Teams', 'Paradox', 'DocuSign'],
     news: [
       { headline: 'iCIMS AI Sourcing Agent named a 2026 Top HR Product of the Year by HR Executive and HR Tech', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'iCIMS appoints Marc Thompson as CEO to drive AI-led growth', date: 'May 2026', source: 'NJBIZ' },
-      { headline: 'iCIMS June Workforce Report: tech-layoff headlines mask a surge in AI-driven hiring demand', date: 'Jun 2026', source: 'iCIMS' },
+      { headline: 'iCIMS named a Leader in IDC MarketScape for enterprise talent acquisition, second year running', date: 'Dec 2026', source: 'iCIMS Newsroom' },
+      { headline: 'iCIMS ranks Top 5 for enterprise recruiting UX in Sapient Insights survey, third straight year', date: 'Nov 2026', source: 'iCIMS Newsroom' },
     ],
     financialHealth: {
       fundingStage: 'Private (PE-backed: Vista Equity, TA Associates)',
@@ -901,8 +901,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'LinkedIn', 'Indeed', 'Google Workspace', 'BambooHR', 'Zapier'],
     news: [
-      { headline: 'Workable introduces AI Resume Screening with explainability scores to help SMB recruiters prioritise candidates', date: 'Jan 2026', source: 'Workable Blog' },
-      { headline: 'Workable launches HR suite adding onboarding, time off, and employee directory modules', date: 'Feb 2026', source: 'Workable Newsroom' },
+      { headline: 'Workable: only 0.1% of candidates engaging its AI recruiting agent asked for a human', date: 'Nov 2026', source: 'GlobeNewswire' },
+      { headline: 'Workable launches native WhatsApp integration for recruiter-candidate messaging', date: 'Oct 2026', source: 'GlobeNewswire' },
       { headline: 'Workable reaches 30,000 customers across 100 countries, reports 28% growth in APAC', date: 'Mar 2026', source: 'Workable Newsroom' },
     ],
     financialHealth: {
@@ -945,7 +945,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'LinkedIn', 'Greenhouse', 'Rippling', 'Notion', 'Gem'],
     news: [
-      { headline: 'Ashby raises $30M Series C to build AI-native ATS for analytics-obsessed recruiting teams', date: 'Jan 2026', source: 'TechCrunch' },
+      { headline: 'Ashby makes AI Interviewer generally available on all All-in-One plans', date: 'Nov 2026', source: 'Ashby' },
       { headline: 'Ashby launches Benchmark product giving companies real-time hiring funnel comparisons by industry and role', date: 'Feb 2026', source: 'Ashby Blog' },
       { headline: 'Ashby surpasses 1,500 paying customers, with notable wins at Notion, Vercel, and Stripe', date: 'Mar 2026', source: 'Ashby Newsroom' },
     ],
@@ -1076,8 +1076,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['LinkedIn', 'Salesforce', 'Microsoft Teams', 'DocuSign', 'HireRight', 'Sense'],
     news: [
-      { headline: 'Bullhorn launches Bullhorn AI, embedding generative AI across sourcing, matching, and client management', date: 'Feb 2026', source: 'Bullhorn Newsroom' },
-      { headline: 'Bullhorn acquires Textkernel to strengthen AI-powered candidate matching with semantic CV parsing', date: 'Jan 2026', source: 'Business Wire' },
+      { headline: 'Bullhorn GRID report: 92% of candidates rate AI voice interviews as good as or better than humans', date: 'Sep 2026', source: 'Bullhorn' },
+      { headline: "Bullhorn and American Staffing Association launch 'AI Job Impact' research partnership", date: 'Oct 2026', source: 'Bullhorn' },
       { headline: 'Bullhorn reports 18% growth in staffing agency customers, surpassing 10,000 clients globally', date: 'Mar 2026', source: 'Bullhorn Newsroom' },
     ],
     financialHealth: {
@@ -1230,7 +1230,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Slack', 'LinkedIn', 'Greenhouse', 'Okta', 'Rippling', 'Carta'],
     news: [
       { headline: 'HiBob brings People Intelligence into Slack to turn workforce insights into action', date: 'Jun 2026', source: 'GlobeNewswire' },
-      { headline: 'HiBob launches native US Payroll to cut complexity and drive confidence for SMBs', date: 'Apr 2026', source: 'HiBob Newsroom' },
+      { headline: 'HiBob adds Microsoft Entra ID and hybrid Active Directory integrations for identity lifecycle', date: 'Nov 2026', source: 'HiBob Newsroom' },
       { headline: 'Salesforce leads $166M round in HiBob at a $3.2B valuation — its largest raise to date', date: 'Sep 2026', source: 'Bloomberg' },
     ],
     financialHealth: {
@@ -1292,7 +1292,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Personio achieves profitability and acquires Munich AI startup aurio to accelerate recruiting AI roadmap', date: 'Apr 2026', source: 'Personio Newsroom' },
       { headline: 'Personio appoints Philipp Richter as Chief People Officer', date: 'Jun 2026', source: 'Personio Newsroom' },
-      { headline: 'Personio surpasses 15,000 customers and €1B ARR milestone, announces IPO consideration for 2027', date: 'Mar 2026', source: 'Financial Times' },
+      { headline: 'Personio acquires German spend-management platform Circula to unite payroll, expenses and benefits', date: 'Oct 2026', source: 'Staffing Industry Analysts' },
     ],
     financialHealth: {
       fundingStage: 'Private (Series E)',
@@ -1336,7 +1336,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['QuickBooks', 'Microsoft 365', 'ADP', 'Salesforce', 'Indeed', 'Workato'],
     news: [
       { headline: "Paycom earns top payroll provider spot in G2's Summer 2026 Grid Reports", date: 'May 2026', source: 'Business Wire' },
-      { headline: 'Paycom Beti payroll self-service reaches 80% employee adoption across its customer base', date: 'Feb 2026', source: 'Paycom Newsroom' },
+      { headline: 'Paycom Q3 revenue up 10% to $544M; full-year outlook raised to $2.213B-$2.218B', date: 'Nov 2026', source: 'Paycom IR' },
       { headline: 'Paycom Q2 2026 revenue up 10% to $531M; raises full-year outlook on 44% adjusted EBITDA margin', date: 'Aug 2026', source: 'Paycom Investor Relations' },
     ],
     financialHealth: {
@@ -1454,9 +1454,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['QuickBooks', 'ADP', 'Microsoft 365', 'Slack', 'Indeed', 'Checkr'],
     news: [
-      { headline: 'Paylocity closes FY2026 with revenue up 11% to $1.77B; guides FY27 to $1.88B–$1.90B', date: 'Aug 2026', source: 'GlobeNewswire' },
+      { headline: 'Paylocity launches AI-powered Recruiting Optimizer built on its Ignite AI platform', date: 'Oct 2026', source: 'GlobeNewswire' },
       { headline: 'New York Jets select Paylocity as their official HCM platform', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'Paylocity acquires AI-native Aidora to automate complex, regulated leave management', date: 'Jul 2026', source: 'GlobeNewswire' },
+      { headline: 'Paylocity Q1 FY27 revenue up 10.7% to $451.7M; FY27 revenue guidance raised to $1.91B-$1.925B', date: 'Nov 2026', source: 'GlobeNewswire' },
     ],
     financialHealth: {
       fundingStage: 'Public (NASDAQ: PCTY)',
@@ -1673,9 +1673,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['QuickBooks', 'Xero', 'FreshBooks', 'Slack', 'Greenhouse', 'BambooHR'],
     news: [
-      { headline: 'Gusto crosses $1B in revenue — AI handles ~50% of code generation and support, IPO chatter resumes', date: 'May 2026', source: 'TechCrunch' },
+      { headline: 'Gusto launches a PEO, Business Compliance and HR Partners for growing small businesses', date: 'Oct 2026', source: 'HR Brew' },
       { headline: 'Xero launches integrated US payroll powered by Gusto, bundling payroll with accounting', date: 'Aug 2026', source: 'CPA Practice Advisor' },
-      { headline: 'Gusto acquires Mosey to close the compliance gap for small businesses with AI-powered state filings', date: 'Apr 2026', source: 'PR Newswire' },
+      { headline: 'Gusto Fall Showcase adds LLC formation, business banking and AI connectors for Claude and ChatGPT', date: 'Oct 2026', source: 'CPA Practice Advisor' },
     ],
     financialHealth: {
       fundingStage: 'Private (Series E)',
@@ -1762,7 +1762,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Square', 'Clover', 'Toast', 'QuickBooks', 'Gusto', 'Lightspeed'],
     news: [
       { headline: 'Homebase launches AI shift scheduling that auto-fills open shifts based on employee availability and sales forecasts', date: 'Feb 2026', source: 'Homebase Newsroom' },
-      { headline: 'Homebase adds team messaging and tip pooling features to simplify restaurant operations', date: 'Jan 2026', source: 'Homebase Blog' },
+      { headline: 'Homebase launches Homebase Assistant, an AI agent for scheduling, hiring and timecard checks', date: 'Oct 2026', source: 'SiliconANGLE' },
       { headline: 'Homebase surpasses 100,000 small business customers and 2.5M hourly workers on platform', date: 'Mar 2026', source: 'Homebase Newsroom' },
     ],
     financialHealth: {
@@ -1806,7 +1806,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['QuickBooks Online', 'QuickBooks Desktop', 'TurboTax', 'Square', 'Shopify', 'Gusto'],
     news: [
       { headline: 'Intuit unveils QuickBooks Workforce with agentic AI Payroll Agent', date: 'May 2026', source: 'Intuit' },
-      { headline: 'QuickBooks Payroll integrates next-day direct deposit for all Premium plan customers at no extra cost', date: 'Feb 2026', source: 'QuickBooks Blog' },
+      { headline: 'QuickBooks adds mobile payroll runs and report-upload switching from ADP and Gusto', date: 'Oct 2026', source: 'QuickBooks Blog' },
       { headline: 'Intuit bundles QuickBooks Payroll with QuickBooks Money for an all-in-one small business finance solution', date: 'Mar 2026', source: 'Intuit Newsroom' },
     ],
   },
@@ -1851,7 +1851,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: "Remote sweeps G2's Summer 2026 Global Employment Platform category — #1 across all four segments", date: 'Jun 2026', source: 'PR Newswire' },
       { headline: 'Remote surpasses $300M ARR and turns cash-flow positive', date: 'May 2026', source: 'TechCrunch' },
-      { headline: 'Remote acquires Bravas to bring identity and device management into its global employment platform', date: 'Apr 2026', source: 'PR Newswire' },
+      { headline: 'Remote rebrands as a financial operating system for the global workforce; payroll up 300% YoY', date: 'Oct 2026', source: 'IT Brief Australia' },
     ],
   },
 
@@ -1873,7 +1873,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Papaya Global partners with Reindeer to automate finance ops with AI', date: 'Jun 2026', source: 'PR Newswire' },
       { headline: 'Papaya Global launches 360 AI, answering payroll and compliance questions from live workforce data', date: 'Jul 2026', source: 'Papaya Global' },
-      { headline: 'Papaya Global and Tech Mahindra partner to modernize global workforce operations and cross-border payments', date: 'Apr 2026', source: 'PR Newswire' },
+      { headline: 'Papaya Global launches Papaya Talent, linking global recruiting, hiring and payroll', date: 'Nov 2026', source: 'HR Dive' },
     ],
   },
 
@@ -1895,7 +1895,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Wagepoint expands from Canada to support US payroll processing, targeting cross-border employers', date: 'Feb 2026', source: 'Wagepoint Blog' },
       { headline: 'Wagepoint integrates with Humi HRIS for a fully connected Canadian HR and payroll experience', date: 'Jan 2026', source: 'Wagepoint Newsroom' },
-      { headline: 'Wagepoint wins Canadian Payroll Software of the Year at the 2025 Cantech Letter Awards', date: 'Nov 2025', source: 'Cantech Letter' },
+      { headline: 'Wagepoint launches unified Québec payroll compliance in French and English at no extra cost', date: 'Sep 2026', source: 'Cantech Letter' },
     ],
   },
 
@@ -1915,7 +1915,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['QuickBooks', 'Xero', 'Indeed', 'Microsoft 365', 'Google Workspace', 'Clover'],
     news: [
-      { headline: 'Paychex Flex launches Flex Intelligent HR, bundling AI analytics and compliance alerts into base plan', date: 'Jan 2026', source: 'Paychex Newsroom' },
+      { headline: 'Pittsburgh Steelers name Paychex official HR and payroll provider in multi-year deal', date: 'Nov 2026', source: 'Paychex Newsroom' },
       { headline: 'Paychex Flex adds same-day direct deposit for hourly employees at no additional premium', date: 'Feb 2026', source: 'Paychex Blog' },
       { headline: 'Paychex Flex earns SOC 2 Type II certification for all modules following expanded security audit', date: 'Mar 2026', source: 'Paychex Newsroom' },
     ],
@@ -1940,8 +1940,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Slack', 'Workday', 'BambooHR', 'Rippling', 'Google Workspace', 'Microsoft Teams'],
     news: [
       { headline: 'Lattice HRIS reaches end of life July 31, completing its exit from core HR and payroll', date: 'Jul 2026', source: 'Lattice' },
-      { headline: 'Lattice ships reimagined Reviews with faster calibrations and inline comp editing', date: 'May 2026', source: 'Lattice' },
-      { headline: 'Lattice launches Workforce Intelligence at Lattiverse, adding Lattice MCP and AI Leverage Insights', date: 'Jun 2026', source: 'PR Newswire' },
+      { headline: 'Lattice unveils Pace, a business performance platform for managing people and AI agents', date: 'Nov 2026', source: 'PR Newswire' },
+      { headline: 'Lattice ships Lattice Meetings plus new MCP tools for goals and manager summaries', date: 'Oct 2026', source: 'Lattice' },
     ],
   },
 
@@ -1962,7 +1962,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Slack', 'Microsoft Teams', 'BambooHR', 'Workday', 'Google Workspace', 'Rippling'],
     news: [
       { headline: '15Five launches Transform coaching marketplace connecting managers with executive coaches on demand', date: 'Feb 2026', source: '15Five Blog' },
-      { headline: '15Five adds AI Meeting Prep to help managers have more effective 1-on-1 conversations using data', date: 'Jan 2026', source: '15Five Newsroom' },
+      { headline: '15Five launches AI-Assisted Reviews, 15Five MCP and a Meeting Assistant agent at Thrive', date: 'Oct 2026', source: 'Business Wire' },
       { headline: '15Five launches new AI capabilities for a continuous performance-management feedback loop', date: 'Jun 2026', source: 'Business Wire' },
     ],
   },
@@ -1983,9 +1983,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Slack', 'Microsoft Teams', 'Workday', 'BambooHR', 'Greenhouse', 'Okta'],
     news: [
-      { headline: 'Culture Amp launches Generative AI insights to surface engagement drivers from free-text survey responses', date: 'Feb 2026', source: 'Culture Amp Newsroom' },
+      { headline: 'Culture Amp publishes six predictions for work in 2027, flagging AI accountability gaps', date: 'Nov 2026', source: 'Culture Amp' },
       { headline: "Culture Amp AI at Work benchmark: 85% encouraged to use AI, 42% don't know how it ties to goals", date: 'Sep 2026', source: 'PR Newswire' },
-      { headline: 'Culture Amp surpasses 6,500 customers across 95 countries, reporting 30% growth in enterprise segment', date: 'Mar 2026', source: 'Culture Amp Blog' },
+      { headline: 'Culture Amp unveils Enso, an agentic AI people partner for leaders in Slack, Claude and ChatGPT', date: 'Oct 2026', source: 'Culture Amp' },
     ],
   },
 
@@ -2029,7 +2029,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Leapsome launches AI Copilot for HR teams to auto-generate review cycles, goals, and survey templates', date: 'Feb 2026', source: 'Leapsome Newsroom' },
       { headline: 'Leapsome raises $60M Series B to accelerate US expansion after strong European growth', date: 'Jan 2026', source: 'TechCrunch' },
-      { headline: 'Leapsome wins Best People Management Tool at the European HR Tech Awards 2025', date: 'Nov 2025', source: 'European HR Tech Awards' },
+      { headline: 'Leapsome launches Six Months to Agentic HR, a guided program for HR teams leading AI adoption', date: 'Oct 2026', source: 'Business Wire' },
     ],
   },
 
@@ -2161,7 +2161,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Workday', 'SAP SuccessFactors', 'Microsoft Teams', 'Salesforce', 'Degreed', 'Okta'],
     news: [
-      { headline: 'Cornerstone showcases Galaxy Workforce Agility platform at Learning Technologies London — 7,000 customers, 140M users', date: 'Apr 2026', source: 'Learning Technologies' },
+      { headline: 'Cornerstone adds Google Cloud training and certification content to Cornerstone Workforce AI', date: 'Oct 2026', source: 'Business Wire' },
       { headline: 'Cornerstone announces global Connect Tour kicking off May 20 in New York City across 15+ cities', date: 'Apr 2026', source: 'Cornerstone Newsroom' },
       { headline: 'Cornerstone launches Workforce AI, an intelligence platform for workforce readiness', date: 'May 2026', source: 'Business Wire' },
     ],
@@ -2183,8 +2183,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Salesforce', 'Microsoft Teams', 'Slack', 'Workday', 'Cornerstone', 'Zoom'],
     news: [
-      { headline: 'Docebo acquires 365Talents to embed skills intelligence into its AI LMS', date: 'May 2026', source: 'UNLEASH' },
-      { headline: 'Docebo unveils most significant release in company history at Inspire 2026 — Companion, MCP Server, AI Tutor, AgentHub', date: 'Apr 2026', source: 'Docebo' },
+      { headline: 'Docebo declares one-time US$60M special dividend, funded by credit facility borrowings', date: 'Nov 2026', source: 'Docebo (SEC 6-K)' },
+      { headline: 'Docebo Q3 revenue up 14% to $70.3M, ARR up 11% to $261.5M; FY guidance raised', date: 'Nov 2026', source: 'Docebo (SEC 6-K)' },
       { headline: 'Docebo Q2 2026: ARR up 9.5% to $255M, FY guidance raised, substantial issuer bid announced', date: 'Aug 2026', source: 'Docebo Investor Relations' },
     ],
   },
@@ -2206,8 +2206,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     integrations: ['Slack', 'Salesforce', 'Zoom', 'BambooHR', 'Zapier', 'Google Workspace'],
     news: [
       { headline: 'TalentLMS Speed-to-Skill report: work is changing faster than companies can build skills', date: 'Jun 2026', source: 'PR Newswire' },
-      { headline: 'TalentLMS reaches 90,000 teams on platform, driven by SMB demand for fast onboarding solutions', date: 'Feb 2026', source: 'TalentLMS Newsroom' },
-      { headline: 'TalentLMS parent company Epignosis launches TalentCards mobile microlearning as standalone product', date: 'Mar 2026', source: 'Epignosis Newsroom' },
+      { headline: 'TalentLMS 7.3 adds an AI Reports Assistant and a Udemy Business integration', date: 'Nov 2026', source: 'TalentLMS' },
+      { headline: 'TalentLMS names winners of its 2026 Training Excellence Awards', date: 'Nov 2026', source: 'PR Newswire' },
     ],
   },
 
@@ -2249,8 +2249,8 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['SAP SuccessFactors', 'Salesforce', 'Microsoft Teams', 'Workday', 'Okta', 'Zoom'],
     news: [
-      { headline: 'SAP Litmos launches AI content recommendation engine personalising learning paths based on role and skill gaps', date: 'Jan 2026', source: 'SAP Litmos Newsroom' },
-      { headline: 'SAP Litmos content library surpasses 2,000 off-the-shelf compliance courses in 40 languages', date: 'Feb 2026', source: 'SAP Blog' },
+      { headline: 'Litmos names 2026 Lenny Award winners at DevLearn', date: 'Nov 2026', source: 'Business Wire' },
+      { headline: 'Litmos launches certification program with Certified Administrator credentials', date: 'Oct 2026', source: 'Litmos' },
       { headline: 'SAP Litmos deepens integration with SAP SuccessFactors for seamless talent and learning data synchronisation', date: 'Mar 2026', source: 'SAP Newsroom' },
     ],
   },
@@ -2315,7 +2315,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['LinkedIn Learning', 'Coursera', 'Cornerstone', 'Workday', 'Microsoft Teams', 'Udemy Business'],
     news: [
-      { headline: 'Degreed partners with Coursera and edX to make 10,000 credential courses directly assignable by HR teams', date: 'Jan 2026', source: 'Degreed Blog' },
+      { headline: 'Degreed launches AI agents that build personalized pathways and audit learning catalogs', date: 'Oct 2026', source: 'Business Wire' },
       { headline: 'Degreed raises $100M Series D to expand skills-based learning platform into 30 new enterprise accounts', date: 'Mar 2026', source: 'Business Wire' },
       { headline: 'Degreed named a Strategic Leader in the 2026 Fosway 9-Grid for Learning Systems for fourth year running', date: 'Apr 2026', source: 'Business Wire' },
     ],
@@ -2383,9 +2383,9 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Workday', 'SAP SuccessFactors', 'Oracle HCM', 'ADP', 'Tableau', 'Microsoft Power BI'],
     news: [
-      { headline: 'Visier unveils next-gen Workforce AI at Outsmart 2026 with Glean MCP integration for in-flow people analytics', date: 'Apr 2026', source: 'PR Newswire' },
+      { headline: 'Visier debuts Talent Agents at HR Tech 2026 to turn people insights into manager action', date: 'Oct 2026', source: 'TechIntelPro' },
       { headline: 'Visier Workforce Planning: Organization Design named a 2026 Top HR Product of the Year', date: 'Sep 2026', source: 'GlobeNewswire' },
-      { headline: 'Visier surpasses 75,000 organisations and 25M employee records analysed on platform', date: 'Mar 2026', source: 'Visier Blog' },
+      { headline: 'Visier 2027 trends report: 48% of workers admit overstating their AI use or expertise', date: 'Nov 2026', source: 'PR Newswire' },
     ],
   },
 
@@ -2449,7 +2449,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     },
     integrations: ['Workday', 'SAP SuccessFactors', 'Oracle HCM', 'Tableau', 'Power BI', 'ServiceNow'],
     news: [
-      { headline: 'OrgVue launches AI Org Design Advisor to model workforce restructuring scenarios in minutes rather than weeks', date: 'Feb 2026', source: 'OrgVue Newsroom' },
+      { headline: "Orgvue launches WebMCP interface so customers' AI agents can work inside its platform", date: 'Oct 2026', source: 'PR Newswire' },
       { headline: 'OrgVue study: AI cited in under 10% of 2026 restructurings as headcount-cutters see slower growth', date: 'Jun 2026', source: 'PR Newswire' },
       { headline: 'OrgVue adds dynamic skills taxonomy mapping to connect role profiles to labour market data in real time', date: 'Mar 2026', source: 'OrgVue Blog' },
     ],
@@ -2517,7 +2517,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Perceptyx acquires AI-native learning platform Lyceum to extend listening into L&D', date: 'May 2026', source: 'UNLEASH' },
       { headline: 'Perceptyx 2026 benchmark: employee engagement ticks up to 81% across 23M responses', date: 'Jun 2026', source: 'Perceptyx Newsroom' },
-      { headline: 'Perceptyx surpasses 700 enterprise customers across 160 countries managing 10M+ active employees', date: 'Mar 2026', source: 'Perceptyx Newsroom' },
+      { headline: 'Perceptyx launches Perceptyx Anywhere to connect listening data to enterprise AI via APIs and MCP', date: 'Sep 2026', source: 'TecHR Series' },
     ],
   },
 
@@ -2604,7 +2604,7 @@ export const vendorDetails: Record<string, VendorDetail> = {
     news: [
       { headline: 'Revelio Labs / CBS News: share of US workers leaving for jobs abroad doubled to 6% (2021–2025)', date: 'May 2026', source: 'CBS News' },
       { headline: 'Revelio Labs launches the Revelio Terminal and a real-time AI Labor Market Tracker', date: 'Jul 2026', source: 'PR Newswire' },
-      { headline: 'Revelio Labs raises $30M Series B to expand global labour market data coverage to 90 countries', date: 'Mar 2026', source: 'TechCrunch' },
+      { headline: 'Revelio Labs acquires job posting data provider SourceStack, its second acquisition', date: 'Nov 2026', source: 'Revelio Labs' },
     ],
   },
 }

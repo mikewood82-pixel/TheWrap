@@ -1,12 +1,12 @@
 const headlines = [
-  { text: 'Harver · acquires Symphony Talent, forming a 1,500-client hiring platform', url: 'https://hrtechfeed.com/harver-acquires-symphony-talent/' },
-  { text: "Gartner · first WFM Magic Quadrant names Dayforce, Workday, UKG and Infor Leaders", url: 'https://www.globenewswire.com/news-release/2026/09/17/3364269/0/en/dayforce-recognized-as-a-leader-in-the-inaugural-gartner-magic-quadrant-for-workforce-management-technology.html' },
-  { text: 'Workday · Silver Lake in talks to take the $51B HCM giant private', url: 'https://www.cnbc.com/2026/08/13/workday-skyrockets-25percent-before-trading-halted-on-report-of-silver-lake-takeover.html' },
-  { text: "Culture Amp · 85% of workers are told to use AI; 42% don't know why", url: 'https://www.prnewswire.com/news-releases/culture-amps-2026-ai-at-work-benchmark-85-are-encouraged-to-use-ai-42-dont-know-why-302881491.html' },
-  { text: 'HR Tech · 14 Top HR Products of the Year named ahead of Vegas', url: 'https://www.globenewswire.com/news-release/2026/09/15/3361894/0/en/hr-executive-and-hr-tech-reveal-2026-top-hr-products-of-the-year.html' },
-  { text: 'iCIMS · Intelligent Hiring Platform brings hiring agents into Teams', url: 'https://hrtechfeed.com/new-hr-tech-from-icims-vervoe/' },
-  { text: 'Fed · first hike since 2023 lifts the benchmark to 3.75%-4%', url: 'https://www.cnbc.com/2026/09/16/fed-rate-decision-september-2026.html' },
-  { text: 'California SB 947 · Newsom has until Sept 30 to sign AI-firing limits', url: 'https://www.cdflaborlaw.com/blog/robots-can-recommend-but-real-people-must-pull-the-trigger-inside-sb-947' },
+  { text: 'SAP · agrees to buy TechWolf to put live skills data into SuccessFactors', url: 'https://www.cio.com/article/4231753/sap-to-acquire-techwolf-to-augment-its-successfactors-hcm-platform.html' },
+  { text: 'ADP · acquires ZenBusiness to add AI business formation for small businesses', url: 'https://finviz.com/news/425446/adp-acquires-zenbusiness' },
+  { text: 'Workday · Q3 FY27 revenue up 11% to $2.7B; subscription revenue up 13%', url: 'https://www.sec.gov/Archives/edgar/data/0001327811/000132781126000057/wday-10312026x991.htm' },
+  { text: 'California · No Robo Bosses Act signed: humans must review AI-driven firings from July 2027', url: 'https://www.gibsondunn.com/artificial-intelligence-in-employment-newsletter-october-2026/' },
+  { text: 'Personio · buys Circula to unite payroll, expenses and benefits', url: 'https://www.staffingindustry.com/news/global-daily-news/personio-buys-spend-management-partner-circula' },
+  { text: 'Dayforce · unveils its Agentic HCM Platform at Discover', url: 'https://www.financialcontent.com/article/gnwcq-2026-10-27-dayforce-unveils-the-agentic-hcm-platform' },
+  { text: 'Gusto · launches a PEO for growing small businesses', url: 'https://www.hr-brew.com/stories/gusto-new-offerings-business-compliance' },
+  { text: 'Revelio Labs · acquires job-posting data provider SourceStack', url: 'https://www.reveliolabs.com/blog/revelio-labs-acquires-sourcestack' },
 ]
 
 export default function NewsTicker() {
