@@ -104,7 +104,7 @@ const glassdoorRatings: Record<string, number> = {
   'bamboohr': 4.2, 'rippling': 3.7, 'gusto': 4.1, 'zenefits': 3.5, 'personio': 4.1,
   'hibob': 4.4, 'factorial': 4.1, 'deel': 3.8, 'humaans': 4.4, 'sage-hr': 3.8,
   'adp': 3.5, 'paychex': 3.7, 'paylocity': 3.9, 'onpay': 4.3, 'homebase': 3.7,
-  'quickbooks-payroll': 4.0, 'patriot-software': 4.2, 'remote': 3.8, 'papaya-global': 3.9, 'wagepoint': 4.3,
+  'quickbooks-payroll': 4.0, 'patriot-software': 4.2, 'remote': 3.8, 'papaya-global': 2.7, 'wagepoint': 4.3,
   'lattice': 4.1, '15five': 4.3, 'culture-amp': 4.2, 'betterworks': 4.0, 'leapsome': 4.4,
   'engagedly': 4.1, 'reflektive': 3.7, 'performyard': 4.2, 'trakstar': 3.9, 'workboard': 3.8,
   'cornerstone-ondemand': 3.6, 'docebo': 4.0, 'talentlms': 4.1, 'absorb-lms': 4.3, 'sap-litmos': 3.8,
