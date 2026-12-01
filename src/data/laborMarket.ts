@@ -81,30 +81,33 @@ export type BenchmarkRow = {
 }
 
 /** Stamped in the page header and the source footer. */
-export const LAST_UPDATED = 'October 2, 2026'
+export const LAST_UPDATED = 'December 1, 2026'
 
 // ─── Bureau of Labor Statistics ───────────────────────────────────────────────
-// Employment Situation for September 2026, released Fri Oct 2. Openings/quits/
-// layoffs are August JOLTS (released Tue Sep 29) — September JOLTS lands Nov 3.
+// Employment Situation for October 2026, released Fri Nov 6. This cycle the
+// cards carry OCTOBER JOLTS (released Tue Dec 1), which happened to land before
+// the November jobs report — so JOLTS and payrolls share a reference month on
+// the cards. The historical table keeps its usual one-month lag (October row =
+// revised September JOLTS) so the column means the same thing in every row.
 export const bls = {
-  period: 'September 2026',
+  period: 'October 2026',
   metrics: [
-    { label: 'Unemployment Rate', value: '4.2%',   change: '+0.1pp',    trend: 'up',   note: 'Rose as workers re-entered · participation up to 61.8%' },
-    { label: 'Job Openings',      value: '7.1M',   change: '−256K',     trend: 'down', note: 'August JOLTS · July revised up to 7.34M' },
-    { label: 'Avg. Hourly Wage',  value: '$37.81', change: '+5¢',       trend: 'up',   note: '+3.0% YoY · another new post-2021 low' },
-    { label: 'Layoffs Rate',      value: '1.0%',   change: '−0.1pp',    trend: 'down', note: 'August JOLTS · 1.64M · down 61K on the month' },
-    { label: 'Quits Rate',        value: '1.9%',   change: 'unchanged', trend: 'flat', note: 'August JOLTS · 3.1M · workers still not moving' },
-    { label: 'Jobs Added (BLS)',  value: '+29K',   change: 'weak',      trend: 'down', note: 'July revised to −10K, August to +133K (−60K combined)' },
+    { label: 'Unemployment Rate', value: '4.1%',   change: '−0.1pp', trend: 'down', note: 'Fell even as participation rose to 61.9% · U-6 up to 7.9%' },
+    { label: 'Job Openings',      value: '7.7M',   change: '+214K',  trend: 'up',   note: 'October JOLTS · beat 7.45M consensus · Sept 7.53M' },
+    { label: 'Avg. Hourly Wage',  value: '$38.00', change: '+14¢',   trend: 'up',   note: '+3.1% YoY · up from 3.0% in September' },
+    { label: 'Layoffs Rate',      value: '1.0%',   change: '−90K',   trend: 'down', note: 'October JOLTS · 1.57M · Sept revised to 1.66M' },
+    { label: 'Quits Rate',        value: '2.1%',   change: '−0.1pp', trend: 'down', note: 'October JOLTS · 3.3M · most of September’s jump to 2.2% held' },
+    { label: 'Jobs Added (BLS)',  value: '+165K',  change: 'strong', trend: 'up',   note: 'August revised to +186K, September to +60K (+84K combined)' },
   ] satisfies MetricCard[],
   historical: [
-    { month: 'May 2026', unemployment: '4.3%', openings: '7.5M', wages: '$37.51', quits: '1.9%' },
     { month: 'Jun 2026', unemployment: '4.2%', openings: '7.4M', wages: '$37.60', quits: '2.0%' },
     { month: 'Jul 2026', unemployment: '4.1%', openings: '7.2M', wages: '$37.65', quits: '2.0%' },
     { month: 'Aug 2026', unemployment: '4.1%', openings: '7.3M', wages: '$37.75', quits: '1.9%' },
-    { month: 'Sep 2026', unemployment: '4.2%', openings: '7.1M', wages: '$37.81', quits: '1.9%', current: true },
+    { month: 'Sep 2026', unemployment: '4.2%', openings: '7.2M', wages: '$37.86', quits: '1.9%' },
+    { month: 'Oct 2026', unemployment: '4.1%', openings: '7.5M', wages: '$38.00', quits: '2.2%', current: true },
   ] satisfies HistoricalRow[],
   historicalNote:
-    'Unemployment and wages are the Employment Situation reference month. Job openings and quits come from JOLTS, which trails by one month — the September row carries August JOLTS, the latest published. July JOLTS was revised up to 7.34M, so the August row still rounds to 7.3M. September JOLTS releases Nov 3.',
+    'Unemployment and wages are the Employment Situation reference month. Job openings and quits come from JOLTS, which trails by one month — the October row carries September JOLTS as revised on Dec 1 (openings 7.53M, quits 2.2%), and the September row carries August JOLTS revised to 7.19M. September wages were revised to $37.86. October JOLTS (7.74M openings, 2.1% quits) is on the cards above and moves into the November row next cycle.',
 }
 
 // ─── Payroll Revisions Tracker ────────────────────────────────────────────────
@@ -120,7 +123,7 @@ export const bls = {
 // Do NOT fold benchmark revisions into these rows — the benchmark is a separate
 // level correction on a different schedule, tracked in `benchmarks` below.
 export const revisions = {
-  period: 'Jan – Sep 2026',
+  period: 'Jan – Oct 2026',
   rows: [
     { month: 'Jan 2026', first: '+130K', second: '+126K', third: '+160K', net: '+30K',  direction: 'up' },
     { month: 'Feb 2026', first: '−92K',  second: '−133K', third: '−156K', net: '−64K',  direction: 'down' },
@@ -129,15 +132,16 @@ export const revisions = {
     { month: 'May 2026', first: '+172K', second: '+129K', third: '+63K',  net: '−109K', direction: 'down' },
     { month: 'Jun 2026', first: '+57K',  second: '+20K',  third: '+31K',  net: '−26K',  direction: 'down' },
     { month: 'Jul 2026', first: '−23K',  second: '+21K',  third: '−10K',  net: '+13K',  direction: 'up' },
-    { month: 'Aug 2026', first: '+162K', second: '+133K', third: '—',     net: '−29K',  direction: 'down' },
-    { month: 'Sep 2026', first: '+29K',  second: '—',     third: '—',     net: '—',     direction: 'pending' },
+    { month: 'Aug 2026', first: '+162K', second: '+133K', third: '+186K', net: '+24K',  direction: 'up' },
+    { month: 'Sep 2026', first: '+29K',  second: '+60K',  third: '—',     net: '+31K',  direction: 'up' },
+    { month: 'Oct 2026', first: '+165K', second: '—',     third: '—',     net: '—',     direction: 'pending' },
   ] satisfies RevisionRow[],
   summary: {
-    up: 4,
+    up: 5,
     down: 3,
-    headline: 'Four up, three down — net −87K across seven settled months',
+    headline: 'Five up, three down — net −63K across eight settled months',
     detail:
-      'Across the seven months that have all three estimates in, first prints averaged +77K while the settled figures average +64K — a drag of about 12K a month, and the tilt has deepened since last cycle. July is the cautionary tale: it printed at −23K, was revised up to +21K, and then landed at −10K, so the month that looked like a clean counterexample last month turned out not to be one. August is two-thirds of the way through the same process and already down 29K. The direction still genuinely varies month to month, but the central tendency is negative.',
+      'Across the eight months that have all three estimates in, first prints averaged +87K while the settled figures average +80K — a drag of about 8K a month, narrower than the 12K we measured last cycle. August did the work: cut from +162K to +133K on its second estimate, it then landed at +186K, 24K above where it started. September is following the same path so far, revised from +29K to +60K. That is the second cycle running in which the story reversed between releases — July looked like a clean upward revision and landed negative, August looked like a downward one and landed positive. The central tendency is still slightly negative, but this month’s lesson is about noise, not bias: the second estimate tells you little about the third.',
   },
   // The annual benchmark recounts payrolls against actual unemployment-insurance
   // tax records. This — not the monthly revisions — is where the large downward
@@ -154,64 +158,65 @@ export const revisions = {
 }
 
 // ─── ADP ──────────────────────────────────────────────────────────────────────
-// National Employment Report for September 2026, released Wed Sep 30. Since the
+// National Employment Report for October 2026, released Wed Nov 4. Since the
 // August overhaul ADP publishes base pay alongside gross pay. The cards below
 // track GROSS pay, the series the page has always shown — base pay runs roughly
-// 1.4pp lower across the board.
+// 1.4–2.8pp lower (stayers 3.0%, changers 4.8%, all 3.2% in October).
 export const adp = {
-  period: 'September 2026',
+  period: 'October 2026',
   reportUrl: 'https://adpemploymentreport.com',
   metrics: [
-    { label: 'Private Jobs Added',     value: '90K',  note: 'September 2026 · first acceleration since May, beat +68K consensus' },
-    { label: 'Job-Stayer Pay Growth',  value: '4.4%', note: 'YoY gross · flat for a sixth straight month (base pay 3.0%)' },
-    { label: 'Job-Changer Pay Growth', value: '7.3%', note: 'YoY gross · premium holding at its widest (base pay 4.8%)' },
-    { label: 'Annual Pay (All)',       value: '4.7%', note: 'YoY gross pay growth, September 2026 (base pay 3.2%)' },
+    { label: 'Private Jobs Added',     value: '86K',  note: 'October 2026 · beat 69K consensus · September revised to 86K' },
+    { label: 'Job-Stayer Pay Growth',  value: '4.4%', note: 'YoY gross · flat for a seventh straight month (base pay 3.0%)' },
+    { label: 'Job-Changer Pay Growth', value: '7.6%', note: 'YoY gross · fastest since March 2024 (base pay 4.8%)' },
+    { label: 'Annual Pay (All)',       value: '4.7%', note: 'YoY gross pay growth, October 2026 (base pay 3.2%)' },
   ] satisfies MetricCard[],
   // Single source of truth for the pay-growth chart — keep in lockstep with the
   // two pay-growth cards above.
   payGrowth: {
     stayer: 4.4,
-    changer: 7.3,
-    caption: 'Switching premium holds at 2.9pp — still the widest gap in the job-changer series.',
+    changer: 7.6,
+    caption: 'Switching premium widens to 3.2pp as job-changer pay hits its fastest pace since March 2024.',
   },
-  // Goods-producing swung back to +31K on manufacturing (+17K) and construction
-  // (+15K). Education/Health (+55K) is again bigger than the whole services
-  // total (+59K); Financial Activities (−16K) and Prof/Business (−11K) are the
-  // drags, which is the knowledge-economy weakness showing up again.
+  // Goods-producing barely moved (+4K): construction +13K offset by mining −8K
+  // and manufacturing −1K. Services (+82K) were led by trade/transport/utilities
+  // (+39K). Prof/Business fell 27K, its third straight loss — and the sharpest
+  // disagreement with BLS, which had the same sector at +70K.
   sectors: [
-    { sector: 'Education & Health',           value: 55,  label: '+55K' },
-    { sector: 'Leisure & Hospitality',        value: 22,  label: '+22K' },
-    { sector: 'Manufacturing',                value: 17,  label: '+17K' },
-    { sector: 'Construction',                 value: 15,  label: '+15K' },
-    { sector: 'Other Services',               value: 6,   label: '+6K' },
-    { sector: 'Information',                  value: 3,   label: '+3K' },
-    { sector: 'Trade, Transport & Utilities', value: 0,   label: '0' },
-    { sector: 'Natural Resources & Mining',   value: -1,  label: '−1K' },
-    { sector: 'Professional & Business Svcs', value: -11, label: '−11K' },
-    { sector: 'Financial Activities',         value: -16, label: '−16K' },
+    { sector: 'Trade, Transport & Utilities', value: 39,  label: '+39K' },
+    { sector: 'Education & Health',           value: 28,  label: '+28K' },
+    { sector: 'Leisure & Hospitality',        value: 19,  label: '+19K' },
+    { sector: 'Financial Activities',         value: 15,  label: '+15K' },
+    { sector: 'Construction',                 value: 13,  label: '+13K' },
+    { sector: 'Other Services',               value: 10,  label: '+10K' },
+    { sector: 'Manufacturing',                value: -1,  label: '−1K' },
+    { sector: 'Information',                  value: -2,  label: '−2K' },
+    { sector: 'Natural Resources & Mining',   value: -8,  label: '−8K' },
+    { sector: 'Professional & Business Svcs', value: -27, label: '−27K' },
   ] satisfies BarDatum[],
 }
 
 // ─── Revelio Labs ─────────────────────────────────────────────────────────────
-// RPLS for September 2026. NOTE: Revelio reported hiring and attrition as sector
-// BREADTH this cycle (13 of 17 / 15 of 17) rather than publishing national rates,
-// so the rate cards carried in prior months have no September value. Breadth is
-// what is sourced; do not carry August's 19.7% / 19.4% forward as if current.
+// RPLS for October 2026, released Nov 5 (WARN figure updated Nov 15). Revelio
+// went back to publishing national hiring/attrition RATES this cycle, and
+// revised the September baseline (now 20.6% / 20.1%) — use the current page's
+// values, not the archived September ones.
 export const revelio = {
-  period: 'September 2026',
+  period: 'October 2026',
   reportUrl: 'https://www.reveliolabs.com/public-labor-statistics/',
   metrics: [
-    { label: 'RPLS Jobs Gained (September)', value: '+56.9K', note: 'Up from +36.5K in August · Public Admin and Health Care led' },
-    { label: 'Active Job Postings',          value: '18.12M', note: '−1.8% MoM · −1.3% YoY · Leisure/Hospitality −14.6%' },
-    { label: 'Low-Hire, Low-Fire Breadth',   value: '13 / 15', note: 'Of 17 sectors: hiring slowed in 13, attrition eased in 15' },
-    { label: 'New AI Adoption Pace',         value: '−48%',   note: 'Off its April peak · ~7% of eligible firms now adopters' },
+    { label: 'RPLS Jobs Gained (October)', value: '+26.0K', note: 'Third straight gain · September revised up to +67.6K' },
+    { label: 'Active Job Postings',        value: '18.35M', note: '−2.4% MoM · +1.1% YoY · Transport/Warehousing −13.1% YoY' },
+    { label: 'Hiring / Attrition Rate',    value: '20.9% / 20.7%', note: 'Both up (+0.3pp / +0.6pp) · attrition off a series low' },
+    { label: 'WARN Layoff Notices',        value: '~16.6K', note: 'Lowest monthly total since 2022 · down from ~30K in September' },
   ] satisfies MetricCard[],
   sectors: [
-    { sector: 'Public Administration',           trend: 'Growing (largest gain)',  direction: 'up' },
-    { sector: 'Health Care & Social Assistance', trend: 'Growing',                 direction: 'up' },
-    { sector: 'Information',                     trend: 'Declining',               direction: 'down' },
-    { sector: 'Transportation',                  trend: 'Declining',               direction: 'down' },
-    { sector: 'Leisure & Hospitality',           trend: 'Postings down most (−14.6%)', direction: 'down' },
+    { sector: 'Health Care & Social Assistance', trend: 'Growing (+17.7K, largest gain)', direction: 'up' },
+    { sector: 'Retail',                          trend: 'Growing (+10.9K)',               direction: 'up' },
+    { sector: 'Public Administration',           trend: 'Growing (+9.5K)',                direction: 'up' },
+    { sector: 'Leisure & Hospitality',           trend: 'Declining (−4.2K)',              direction: 'down' },
+    { sector: 'Information',                     trend: 'Declining (−4.1K)',              direction: 'down' },
+    { sector: 'Professional & Business Svcs',    trend: 'Declining (−3.4K)',              direction: 'down' },
   ] satisfies SectorTrend[],
 }
 
@@ -219,42 +224,43 @@ export const revelio = {
 // Demand-side lens: job-posting counts scraped daily from 300k+ employer career
 // sites (225k+ U.S.). Quarterly, so it refreshes on its own cadence — `note`
 // flags when the next report is due so a lagging quarter doesn't read as stale.
-// Q3 was still unpublished as of the Oct 2 refresh — the quarter only just
-// closed; Q2 numbers stand. Check again on the November pass.
+// Q3 2026 read Dec 1 straight off the report page (aspentechlabs.com 403s to
+// WebFetch but renders in a browser). Headline postings figure is September;
+// YoY is September vs September (the Q3 average was +3.6%).
 export const aspen = {
-  period: 'Q2 2026',
-  note: 'Latest available — Q3 report expected later in October',
-  reportUrl: 'https://aspentechlabs.com/jobmarketpulse-reports/2026/jobmarketpulse-report-q2-2026',
+  period: 'Q3 2026',
+  note: 'Latest available — Q4 report expected early 2027',
+  reportUrl: 'https://aspentechlabs.com/jobmarketpulse-reports/2026/jobmarketpulse-report-q3-2026',
   metrics: [
-    { label: 'U.S. Job Postings',       value: '6.45M',   note: '+3.7% YoY · every month of Q2 held above 6.4M' },
-    { label: 'Median Full-Time Salary', value: '$62,234', note: '+6.1% YoY · +$3,578' },
-    { label: 'Salary Transparency',     value: '53.6%',   note: '+5.0pp YoY · disclosure still climbing' },
-    { label: 'White-Collar Demand',     value: '+6.3%',   note: 'YoY · led by IT, Business Svcs, Engineering' },
-    { label: 'Blue-Collar Demand',      value: '+2.7%',   note: 'YoY · Warehouse, Transport, Production' },
-    { label: 'Healthcare Demand',       value: '+2.8%',   note: 'YoY · broader healthcare outpacing clinical nursing' },
+    { label: 'U.S. Job Postings',       value: '6.74M',   note: '+5.7% YoY · every month of Q3 above 6.7M, a one-year high' },
+    { label: 'Median Full-Time Salary', value: '$61,495', note: '+5.6% YoY · +$3,255 · flat since June' },
+    { label: 'Salary Transparency',     value: '54.8%',   note: '+4.6pp YoY · a new high every month of Q3' },
+    { label: 'White-Collar Demand',     value: '+11.5%',  note: 'YoY · nearly double Q2’s 6.3% · Engineering, IT, Business Svcs' },
+    { label: 'Blue-Collar Demand',      value: '+4.7%',   note: 'YoY · Warehouse, Transportation, Production' },
+    { label: 'Healthcare Demand',       value: '+0.8%',   note: 'YoY · cooled as direct nursing postings fell' },
   ] satisfies MetricCard[],
   // Category growth — YoY % change. `value` drives the bar, `label` is displayed.
   categoryGrowth: [
-    { sector: 'Engineering',            value: 20.7, label: '+20.7%' },
-    { sector: 'Information Technology', value: 15.1, label: '+15.1%' },
+    { sector: 'Engineering',            value: 28.4, label: '+28.4%' },
+    { sector: 'Information Technology', value: 20.4, label: '+20.4%' },
+    { sector: 'Business Services',      value: 16.3, label: '+16.3%' },
+    { sector: 'Production',             value: 16.3, label: '+16.3%' },
+    { sector: 'Transportation',         value: 14.4, label: '+14.4%' },
     { sector: 'Warehouse',              value: 13.6, label: '+13.6%' },
-    { sector: 'Production',             value: 11.4, label: '+11.4%' },
-    { sector: 'Business Services',      value: 10.4, label: '+10.4%' },
-    { sector: 'Transportation',         value: 8.9,  label: '+8.9%' },
-    { sector: 'Restaurants',            value: -2.3, label: '−2.3%' },
-    { sector: 'Education',              value: -3.0, label: '−3.0%' },
+    { sector: 'Education',              value: 0.7,  label: '+0.7%' },
+    { sector: 'Restaurants',            value: -1.0, label: '−1.0%' },
   ] satisfies BarDatum[],
   topCategories: [
-    { category: 'Restaurants',            postings: '782,468', yoy: '−2.3%',  direction: 'down' },
-    { category: 'Retail',                 postings: '724,553', yoy: '+1.2%',  direction: 'up' },
-    { category: 'Healthcare',             postings: '586,779', yoy: '+3.1%',  direction: 'up' },
-    { category: 'Nursing',                postings: '517,722', yoy: '+1.1%',  direction: 'up' },
-    { category: 'Education',              postings: '356,632', yoy: '−3.0%',  direction: 'down' },
-    { category: 'Business Services',      postings: '283,306', yoy: '+10.4%', direction: 'up' },
-    { category: 'Sales',                  postings: '248,585', yoy: '−2.7%',  direction: 'down' },
-    { category: 'Maintenance',            postings: '223,931', yoy: '+5.5%',  direction: 'up' },
-    { category: 'Transportation',         postings: '212,259', yoy: '+8.9%',  direction: 'up' },
-    { category: 'Information Technology', postings: '188,711', yoy: '+15.1%', direction: 'up' },
+    { category: 'Restaurants',            postings: '819,323', yoy: '−1.0%',  direction: 'down' },
+    { category: 'Retail',                 postings: '773,392', yoy: '+1.8%',  direction: 'up' },
+    { category: 'Healthcare',             postings: '581,475', yoy: '+2.0%',  direction: 'up' },
+    { category: 'Nursing',                postings: '522,075', yoy: '−1.7%',  direction: 'down' },
+    { category: 'Business Services',      postings: '301,323', yoy: '+16.3%', direction: 'up' },
+    { category: 'Education',              postings: '290,045', yoy: '+0.7%',  direction: 'up' },
+    { category: 'Sales',                  postings: '261,662', yoy: '−2.0%',  direction: 'down' },
+    { category: 'Maintenance',            postings: '233,753', yoy: '+6.9%',  direction: 'up' },
+    { category: 'Transportation',         postings: '232,864', yoy: '+14.4%', direction: 'up' },
+    { category: 'Information Technology', postings: '207,274', yoy: '+20.4%', direction: 'up' },
   ] as { category: string; postings: string; yoy: string; direction: 'up' | 'down' | 'flat' }[],
 }
 
@@ -263,57 +269,57 @@ export const aspen = {
 // the fold. Refresh every release cycle.
 export const latestRelease = {
   source: 'BLS Employment Situation',
-  period: 'September 2026',
-  releasedOn: 'Fri Oct 2, 2026',
-  headline: 'Payrolls slow to +29K and July flips back to negative at −10K as August is cut to +133K — but unemployment’s rise to 4.2% came from workers returning, and ADP saw its first acceleration since May',
+  period: 'October 2026',
+  releasedOn: 'Fri Nov 6, 2026',
+  headline: 'Payrolls rebound to +165K, August and September are revised up 84K, and unemployment slips to 4.1% while more people are looking — the best report of the year, with ADP and Revelio both running cooler',
   stats: [
-    { label: 'Nonfarm Payrolls', value: '+29K',   detail: 'private +46K · government −17K' },
-    { label: 'Prior Revisions',  value: '−60K',   detail: 'July cut to −10K · August to +133K' },
-    { label: 'Unemployment',     value: '4.2%',   detail: '+0.1pp · participation up to 61.8%' },
-    { label: 'Avg. Hourly Wage', value: '$37.81', detail: '+5¢ MoM · +3.0% YoY' },
+    { label: 'Nonfarm Payrolls', value: '+165K',  detail: 'private +159K · government +6K' },
+    { label: 'Prior Revisions',  value: '+84K',   detail: 'August to +186K · September to +60K' },
+    { label: 'Unemployment',     value: '4.1%',   detail: '−0.1pp · participation up to 61.9%' },
+    { label: 'Avg. Hourly Wage', value: '$38.00', detail: '+14¢ MoM · +3.1% YoY' },
   ],
-  takeaway: 'September was soft at +29K, and the revisions went the other way again: July has been cut from +21K to −10K and August from +162K to +133K, 60K between them. Last month July looked like the clean counterexample to the revision story — a bad headline revised up. It has now landed negative after all. The underlying trend is the four-month run of +31K, −10K, +133K, +29K: positive on average, barely. Two things make this better than it reads. Unemployment rose to 4.2%, but it rose for the healthy reason — participation climbed 0.2pp to 61.8%, meaning people re-entered the labor force rather than employment collapsing. And ADP posted +90K, its first acceleration since May and a beat on consensus, led by education/health (+55K) and leisure/hospitality (+22K). That is the opposite of last month, when BLS ran hot and ADP ran cold; the two series have simply swapped sides, which is a reason to average them rather than trust either. The weak spots are consistent across sources: financial activities −16K and professional/business services −11K at ADP, information −10K and government −17K at BLS. Wage growth slipped again to 3.0% YoY. August JOLTS showed openings down 256K to 7.08M with the vacancy yield falling to 0.71 from 0.75 — postings exist, hiring is not following.',
+  takeaway: 'October beat a consensus of roughly +60K by more than 100K, and the revisions finally broke the other way: August went from +133K to +186K and September from +29K to +60K, 84K between them. The three-month average is now about +137K, against +48K over the prior twelve months. The gains were broad and private — professional and business services +70K, health care +42K, transportation and warehousing +25K, manufacturing +19K — while government added only 6K. Unemployment fell to 4.1% even as participation rose to 61.9%, which is the good version of a falling rate: more people looking and more of them finding work. Wage growth ticked back up to 3.1% YoY. Two cautions. ADP had +86K and Revelio +26K, so the private-data reads are well below BLS again, and the biggest gap is in the sector that matters most to HR tech buyers — BLS has professional and business services at +70K, ADP at −27K. And U-6 rose to 7.9% from 7.6%, so underemployment did not improve with the headline. October JOLTS, out Dec 1, backs the stronger read: openings up 214K to 7.74M, layoffs down to 1.57M.',
 }
 
 // ─── Upcoming Releases ────────────────────────────────────────────────────────
 // Surfaces the next-on-the-calendar BLS/ADP/JOLTS releases so readers know
 // when fresher data lands. Curated manually — refresh dates each cycle.
 export const upcomingReleases = [
-  { date: 'Tue Nov 3', source: 'BLS JOLTS',      what: 'September 2026 job openings, hires, quits' },
-  { date: 'Wed Nov 4', source: 'ADP NER',        what: 'October 2026 private payrolls + pay growth' },
-  { date: 'Fri Nov 6', source: 'BLS Employment', what: 'October 2026 nonfarm payrolls + unemployment' },
+  { date: 'Wed Dec 2', source: 'ADP NER',        what: 'November 2026 private payrolls + pay growth' },
+  { date: 'Fri Dec 4', source: 'BLS Employment', what: 'November 2026 nonfarm payrolls + unemployment' },
+  { date: 'Tue Jan 5', source: 'BLS JOLTS',      what: 'November 2026 job openings, hires, quits' },
 ]
 
 // ─── HR Implications ──────────────────────────────────────────────────────────
 export const implications: Implication[] = [
   {
-    tldr: 'July flipped back to negative — and the revision drag has deepened, not eased',
-    headline: 'The month that looked like a counterexample landed negative after all',
-    body: 'Last cycle July printed at −23K, got revised up to +21K, and we flagged it as the clean counterexample to the idea that first prints are too optimistic. It has now landed at −10K. August came down too, from +162K to +133K, for 60K between them. Zoom out and the record for 2026 is this: across the seven months with all three estimates published, first prints averaged +77K while the settled figures average +64K — a drag of roughly 12K a month, wider than the 8K we measured last cycle. The direction still genuinely varies, four months up and three down, so this is not a thumb on the scale. It is a measurement lag that runs against you specifically when hiring is decelerating, because the initial print rests on about 55% of the survey sample and late reporters skew smaller and more distressed. The operating rule stands and has now been tested twice: do not move headcount on a first print. Wait for the third.',
+    tldr: 'October was the strongest month of 2026, and the revisions went up for once',
+    headline: 'A genuinely good report, which is exactly when the wait-for-the-third rule matters most',
+    body: 'Payrolls rose 165K in October, and August and September were revised up by a combined 84K. After a summer of first prints that kept getting cut, that is a real change in tone, and the three-month average of roughly +137K is the healthiest the series has looked all year. It is tempting to treat this as the all-clear and re-open every frozen req. Do not do it on one print. The revisions tracker shows why: August was cut by 29K on its second estimate and then revised up by 53K on its third, so the second read told you almost nothing about where it would land. A strong first print in a decelerating year is exactly the kind of number that can come back down. The practical move is to re-open the reqs you would regret losing if hiring really is turning, such as hard-to-fill and revenue-adjacent roles, and to hold the rest until the November and December reports confirm the trend.',
   },
   {
-    tldr: 'BLS says +29K, ADP says +90K — the two series have swapped sides',
-    headline: 'The payroll counts disagree again, in the opposite direction from last month',
-    body: 'In August, BLS ran hot at +162K while ADP came in at +38K and we told you to anchor on the private-sector reads. This month it is exactly reversed: BLS has +29K while ADP posted +90K, its first acceleration since May and a beat on a +68K consensus. Revelio sits in between at +56.9K. Anyone who picked a favorite series last month and planned around it has now been wrong twice. The useful discipline is to treat the three as a range — call it +30K to +90K, centering somewhere near +55K — and to notice that the disagreement itself is information: when methodologies this different diverge this much, nobody has a clean read, and that is a reason to weight your own funnel data more heavily than any national print. Your req-to-offer conversion and time-to-fill are measured without a birth-death model.',
+    tldr: 'BLS says professional services added 70K, ADP says it lost 27K',
+    headline: 'The three payroll counts disagree most in the sector that buys HR tech',
+    body: 'BLS has +165K, ADP +86K, and Revelio +26K. That is a wider spread than last month, and BLS is now the high outlier again after running low in September. The sector detail is where it gets uncomfortable. BLS shows professional and business services up 70K — professional and technical services +33K, administrative support +28K. ADP shows the same sector down 27K, its third straight monthly loss, and Revelio has it down 3.4K. Those cannot all be right. Professional services is the core buyer base for HR tech and a large share of the white-collar roles your recruiters fill, so this disagreement matters more than the headline one. Until the revisions settle it, treat white-collar demand as unresolved rather than recovering, and weight your own pipeline data — application volume, offer acceptance, time to fill — above any of the three national reads.',
   },
   {
-    tldr: 'Unemployment rose to 4.2%, but for the healthy reason this time',
-    headline: 'A rising unemployment rate that is good news, which is rarer than it sounds',
-    body: 'The unemployment rate went up 0.1pp to 4.2%. Read in isolation that is deterioration. It is not, and the distinction matters because it is the opposite of what we saw earlier this year. Participation climbed 0.2pp to 61.8% — people came back into the labor force and were counted as looking for work. Compare that with the spring, when the rate fell to 4.1% while participation dropped, meaning the improvement was people giving up rather than finding jobs. Same headline direction, opposite meaning. For recruiting, a rising participation rate is the single most useful thing in this report: your applicant pool is getting deeper, including people who had stopped looking. If you have roles that have been hard to fill all year, this is the month to re-open the search rather than the month to panic about a softening market.',
+    tldr: 'Unemployment fell to 4.1% for the right reason, but underemployment rose',
+    headline: 'The headline rate improved while the broader measure moved the other way',
+    body: 'The unemployment rate fell 0.1pp to 4.1% while participation rose 0.1pp to 61.9%. That is the good version of a falling rate: more people in the labor force and more of them employed. Last month the rate rose for the healthy reason, people re-entering, and this month those re-entrants appear to be landing. Your applicant pools should be deeper than they were in the spring. The caution is U-6, the broad underemployment measure that counts part-timers who want full-time work and people only loosely attached to the labor force. It rose from 7.6% to 7.9%. So the gains are not reaching everyone, and part of the new supply is people taking hours they did not choose. For hourly and frontline hiring, expect more candidates who are already working part-time elsewhere and are looking for full-time hours. Lead with schedule stability, not just the rate.',
   },
   {
-    tldr: 'Wage growth hit 3.0% — a new low — while switchers still get 7.3%',
-    headline: 'The gap between what you pay to keep someone and what they get for leaving has not budged',
-    body: 'Average hourly earnings rose 3.0% year over year, down from 3.1% and another post-2021 low. Meanwhile ADP has job-changer gross pay growth at 7.3% against job-stayers at 4.4% — flat for a sixth consecutive month, with the switching premium holding at 2.9pp, the widest in the series. On the base-pay series ADP introduced in August, the same comparison is 4.8% versus 3.0%. The pattern has now persisted long enough that it should change how you plan rather than just how you worry. Cooling headline wage growth gives you cover to hold merit budgets down, and most organizations will take it. But the premium for leaving has not compressed at all, which means the saving is being funded by your flight risks. If you are going to run a 3% merit cycle, pair it with off-cycle adjustments for the people whose market rate is set by that 7.3% number, because the headline is not describing them.',
+    tldr: 'Job-changer pay hit 7.6%, its fastest since March 2024, while stayers sit at 4.4%',
+    headline: 'The switching premium is widening, not just holding',
+    body: 'Average hourly earnings rose 14 cents to $38.00, and annual growth ticked up to 3.1% from 3.0%. ADP has job-stayer gross pay flat at 4.4% for a seventh straight month, while job-changer pay rose to 7.6% from 7.3%, the fastest since March 2024. The switching premium is now 3.2pp, up from 2.9pp last month, so it has gone from holding steady to growing. On ADP’s base-pay series the gap is 4.8% vs 3.0%. Quits support this: September JOLTS had the quits rate jump to 2.2% (revised), its biggest monthly move since 2023, and it held at 2.1% in October. Workers have noticed that leaving pays and are starting to act on it again. If you set merit budgets on the 3% headline this year, expect regretted attrition to show up in Q1 among people whose market rate tracks the 7.6% figure. Off-cycle adjustments for those roles are cheaper than replacing them.',
   },
   {
-    tldr: 'Education and health is the whole market; knowledge work is where the losses are',
-    headline: 'One sector is carrying the economy, and it is not the one hiring HR tech',
-    body: 'ADP has education and health services at +55K out of +59K for all service industries combined — the sector is, arithmetically, the entire services gain. BLS agrees in direction with health care +17K, alongside leisure and hospitality +10K, construction +11K, and manufacturing +9K. The losses cluster in white-collar work: ADP has financial activities at −16K and professional and business services at −11K, BLS has information at −10K and professional and business services at −9K, and Revelio independently records employment declines in Information and Transportation. Government shed 17K at BLS, reversing part of August’s local-education bounce. If you recruit in finance, consulting, tech, or media, the market has loosened for the third month running and your offer-acceptance rates should reflect that. If you recruit clinicians or teachers, you are competing in the only genuinely tight lane left and should expect none of the leverage the national headlines imply you have.',
+    tldr: 'Openings rose to 7.74M and layoffs fell, so the freeze is thawing from both sides',
+    headline: 'Demand is coming back on postings, and Aspen and JOLTS now agree on it',
+    body: 'October JOLTS, released Dec 1, had openings up 214K to 7.74M, ahead of a 7.45M consensus, after September jumped 333K. Layoffs fell to 1.57M, and Revelio’s count of WARN notices fell to about 16.6K, the lowest monthly total since 2022. Aspen’s Q3 JobMarketPulse, now published, points the same way. U.S. postings were 6.74M in September, up 5.7% YoY, and every month of Q3 held above any month of the prior year. White-collar demand rose 11.5%, nearly double Q2’s pace, led by Engineering (+28.4%) and IT (+20.4%), with defense contractors, Big Tech, and bank technology teams driving it. Revelio’s active postings fell 2.4% on the month but are still up 1.1% YoY. Hiring has lagged openings all year, with October hires slipping to 5.37M, so not every posting will turn into a hire. Still, the direction has changed. If you recruit engineers or technologists, competition for candidates is getting tougher. Plan Q1 sourcing budgets for a tighter market than the one you had over the summer.',
   },
   {
-    tldr: 'Openings fell 256K and postings keep thinning, while AI adoption cools but pays off',
-    headline: 'Demand is draining slowly, and the AI story got more interesting than "it takes jobs"',
-    body: 'August JOLTS had openings down 256K to 7.08M, with the vacancy yield — hires per opening — slipping to 0.71 from the 0.75 that held through 2025 and most of 2026. Layoffs fell to a 1.0% rate and quits held at 1.9%, so the freeze is intact on both sides while the pool of advertised work shrinks. Revelio has active postings down 1.8% on the month to 18.12M and down 1.3% year over year, with leisure and hospitality off 14.6%. Aspen’s Q2 JobMarketPulse still reads +3.7% YoY on 6.45M postings, but that is now two quarters stale and Q3 should land later this month. The genuinely new finding is Revelio’s AI data, and it complicates the usual narrative in both directions. The pace of new firm adoption is down 48% from its April peak and fell 17% from July to August, so the land-grab phase is over; cumulative adoption sits at roughly 7% of eligible US hiring firms. Yet adopters have expanded headcount 27% more than non-adopters since the pre-ChatGPT baseline, and 90% of the measured change in work activity is happening inside existing occupations rather than through jobs disappearing. Taken together: AI is reshaping what roles do far more than it is deleting them, the firms adopting it are growing faster, and the risk for HR is not mass displacement but job descriptions and skills frameworks that quietly stop matching the actual work.',
+    tldr: 'Salary transparency hit 54.8% and agency nursing postings are up 64%',
+    headline: 'Two structural shifts in the Aspen data matter more than the quarterly numbers',
+    body: 'Aspen has 54.8% of U.S. postings disclosing a pay range in September, a new high in every month of Q3 and up 4.6pp in a year. Massachusetts rose 24.6pp after its disclosure law took effect. In Washington, New York, California, and Colorado, more than four in five postings now list pay. So candidates increasingly see your range before they apply. If your ranges are stale, you lose applicants before a recruiter ever talks to them. The second shift is staffing. Agency postings rose 15.3% YoY to 1.57M, and agency nursing postings jumped 64.4% even as nurse postings direct from employers fell. Healthcare employers are turning to agencies to fill clinical roles they cannot fill directly, at agency margins. If you are in healthcare, that is a cost line to model now. If you sell to healthcare, it is a sign that direct-sourcing and internal-mobility tools have a budget case right now.',
   },
 ]
