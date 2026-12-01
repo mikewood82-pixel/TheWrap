@@ -97,12 +97,12 @@ const rawVendors = [
 /** Glassdoor ratings by vendor slug */
 const glassdoorRatings: Record<string, number> = {
   'workday': 3.5, 'sap-successfactors': 3.8, 'oracle-hcm-cloud': 3.5, 'ukg-pro': 3.2,
-  'ceridian-dayforce': 3.8, 'paycom': 3.9, 'paychex-flex': 3.7, 'infor-hcm': 3.5,
+  'ceridian-dayforce': 3.8, 'paycom': 3.3, 'paychex-flex': 3.7, 'infor-hcm': 3.5,
   'darwinbox': 4.1, 'namely': 3.5,
-  'greenhouse': 4.1, 'lever': 3.9, 'icims': 3.8, 'ashby': 4.3, 'smartrecruiters': 3.8,
+  'greenhouse': 4.1, 'lever': 3.9, 'icims': 3.2, 'ashby': 4.3, 'smartrecruiters': 3.8,
   'workable': 4.2, 'jazzhr': 3.9, 'bullhorn': 3.8, 'breezy-hr': 4.1, 'oracle-taleo': 3.5,
   'bamboohr': 4.2, 'rippling': 3.7, 'gusto': 4.1, 'zenefits': 3.5, 'personio': 4.1,
-  'hibob': 4.4, 'factorial': 4.1, 'deel': 3.8, 'humaans': 4.4, 'sage-hr': 3.8,
+  'hibob': 4.4, 'factorial': 4.1, 'deel': 4.4, 'humaans': 4.4, 'sage-hr': 3.8,
   'adp': 3.5, 'paychex': 3.7, 'paylocity': 3.9, 'onpay': 4.3, 'homebase': 3.7,
   'quickbooks-payroll': 4.0, 'patriot-software': 4.2, 'remote': 3.8, 'papaya-global': 2.7, 'wagepoint': 4.3,
   'lattice': 4.1, '15five': 4.3, 'culture-amp': 4.2, 'betterworks': 4.0, 'leapsome': 4.4,
