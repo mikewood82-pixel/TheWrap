@@ -64,7 +64,7 @@ const VENDORS = [
   { slug: 'docebo', name: 'Docebo', category: 'L&D', desc: 'AI-powered LMS for corporate learning with content marketplace' },
   { slug: 'talentlms', name: 'TalentLMS', category: 'L&D', desc: 'Affordable, easy-to-use LMS for SMBs and customer training' },
   { slug: 'absorb-lms', name: 'Absorb LMS', category: 'L&D', desc: 'Modern LMS with intuitive UX and strong ecommerce capabilities' },
-  { slug: 'sap-litmos', name: 'SAP Litmos', category: 'L&D', desc: 'Cloud LMS for compliance and sales training, integrates with SAP ecosystem' },
+  { slug: 'sap-litmos', name: 'Litmos', category: 'L&D', desc: 'Cloud LMS for compliance and sales training, integrates with SAP ecosystem' },
   { slug: '360learning', name: '360Learning', category: 'L&D', desc: 'Collaborative learning platform focused on peer-generated content' },
   { slug: 'linkedin-learning', name: 'LinkedIn Learning', category: 'L&D', desc: 'Vast content library for professional skills development, integrates with LinkedIn' },
   { slug: 'degreed', name: 'Degreed', category: 'L&D', desc: 'Learning experience platform focused on skills intelligence and upskilling' },
