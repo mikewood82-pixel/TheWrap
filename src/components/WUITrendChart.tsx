@@ -1,12 +1,15 @@
 import { useState } from 'react'
+import type { ChartMilestone } from '../data/laborMarket'
 
 type Point = { date: string; wui: number }
 
 type Props = {
   data: Point[]
+  milestones?: ChartMilestone[]
 }
 
 const STROKE = '#B8561C'
+const MILESTONE = '#4b5563'
 
 const RANGES = [
   { label: '1Y',  months: 12 },
@@ -33,7 +36,7 @@ function formatTooltipDate(date: string): string {
   return `${MONTH_LONG[idx]} ${y}`
 }
 
-export default function WUITrendChart({ data }: Props) {
+export default function WUITrendChart({ data, milestones = [] }: Props) {
   const [range, setRange] = useState<RangeLabel>('5Y')
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null)
 
@@ -73,6 +76,20 @@ export default function WUITrendChart({ data }: Props) {
   const last = pts[pts.length - 1]
   const hovered = hoveredIndex !== null ? pts[hoveredIndex] : null
 
+  // Snap each milestone to the first plotted month on or after it. The series
+  // is plotted by index, not by date (it has gaps, e.g. no Oct 2025 survey), so
+  // a date-scaled x would drift. Milestones outside the visible range are dropped.
+  const firstMonth = trimmed[0].date.slice(0, 7)
+  const lastMonth = trimmed[trimmed.length - 1].date.slice(0, 7)
+  const visibleMilestones = milestones
+    .filter(m => m.month >= firstMonth && m.month <= lastMonth)
+    .map(m => ({ ...m, index: trimmed.findIndex(p => p.date.slice(0, 7) >= m.month) }))
+    .filter(m => m.index >= 0)
+    .map(m => ({ ...m, x: x(m.index) }))
+  const hoveredMilestone = hoveredIndex !== null
+    ? visibleMilestones.find(m => m.index === hoveredIndex)
+    : undefined
+
   // Convert a clientX into the nearest data-point index. The SVG renders at
   // any width via viewBox, so we scale clientX-rect.left back into viewBox
   // coordinates before searching.
@@ -94,8 +111,8 @@ export default function WUITrendChart({ data }: Props) {
   }
 
   // Tooltip geometry — sized in viewBox units so it scales with the chart.
-  const ttW = 110
-  const ttH = 38
+  const ttW = hoveredMilestone ? 150 : 110
+  const ttH = hoveredMilestone ? 52 : 38
   const tooltipX = hovered
     ? Math.max(pad.left, Math.min(W - pad.right - ttW, hovered.x - ttW / 2))
     : 0
@@ -166,6 +183,35 @@ export default function WUITrendChart({ data }: Props) {
         {/* Area + line */}
         <path d={areaPath} fill={STROKE} fillOpacity={0.1} />
         <path d={linePath} fill="none" stroke={STROKE} strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" />
+
+        {/* Milestone callouts — dotted rule + label along the top of the plot */}
+        {visibleMilestones.map(m => (
+          <g key={m.month} pointerEvents="none">
+            <line
+              x1={m.x}
+              x2={m.x}
+              y1={pad.top + 14}
+              y2={pad.top + cH}
+              stroke={MILESTONE}
+              strokeWidth={1}
+              strokeDasharray="2,3"
+              opacity={0.6}
+            />
+            <text
+              x={m.x}
+              y={pad.top + 10}
+              textAnchor="middle"
+              fontSize={10}
+              fontWeight={600}
+              fill={MILESTONE}
+              stroke="white"
+              strokeWidth={3}
+              paintOrder="stroke"
+            >
+              {m.label}
+            </text>
+          </g>
+        ))}
 
         {/* Sparse x-axis labels */}
         {trimmed.map((p, i) => (
@@ -240,6 +286,17 @@ export default function WUITrendChart({ data }: Props) {
             >
               {hovered.v.toFixed(1)}
             </text>
+            {hoveredMilestone && (
+              <text
+                x={tooltipX + ttW / 2}
+                y={tooltipY + 45}
+                textAnchor="middle"
+                fontSize={9}
+                fill={MILESTONE}
+              >
+                {hoveredMilestone.detail}
+              </text>
+            )}
           </g>
         )}
       </svg>
