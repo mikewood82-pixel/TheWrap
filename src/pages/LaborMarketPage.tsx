@@ -14,6 +14,7 @@ import {
   latestRelease,
   upcomingReleases,
   implications,
+  wuiMilestones,
 } from '../data/laborMarket'
 
 function TrendIndicator({ direction }: { direction: string }) {
@@ -163,7 +164,7 @@ function WUISection() {
           </div>
         </div>
 
-        <WUITrendChart data={series} />
+        <WUITrendChart data={series} milestones={wuiMilestones} />
       </div>
 
       {/* Component breakdown — three cards */}

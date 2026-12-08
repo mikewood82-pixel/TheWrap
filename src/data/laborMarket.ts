@@ -80,6 +80,21 @@ export type BenchmarkRow = {
   note: string
 }
 
+/**
+ * Dated callouts drawn as dotted vertical lines on the WUI trend chart.
+ * `month` is YYYY-MM; the line snaps to the first index month on or after it.
+ * `detail` is added to the hover tooltip for that month.
+ */
+export type ChartMilestone = {
+  month: string
+  label: string
+  detail: string
+}
+
+export const wuiMilestones: ChartMilestone[] = [
+  { month: '2022-11', label: 'ChatGPT released', detail: 'ChatGPT released Nov 30, 2022' },
+]
+
 /** Stamped in the page header and the source footer. */
 export const LAST_UPDATED = 'December 4, 2026'
 
