@@ -31,6 +31,77 @@ export const currentSponsor: Sponsor | null = null
 
 export const newsletters: Newsletter[] = [
   {
+    slug: 'quality-and-authenticity-in-the-ai-age',
+    date: 'December 22, 2026',
+    title: 'Quality and Authenticity in the AI Age',
+    tag: 'AI & Future of Work',
+    excerpt:
+      'AI can make things faster and cheaper, but it can’t give them a heart. My bet for 2027: authenticity and low tech get louder.',
+    body: `
+<img src="/newsletters/edition-97/quality-and-authenticity.webp" alt="Dorothy holds an oil can to the Tin Man’s mouth as the Scarecrow looks on, in a scene from The Wizard of Oz" />
+
+<p>I’ve been thinking a lot about quality lately...</p>
+
+<p>Not the shiny, looks-good-on-the-surface kind. The real kind, where someone put time, care and maybe a little struggle into making something. Right now we’re surrounded by stuff that looks the part and has nothing inside, and AI is cranking out more of it every day.</p>
+
+<p>Think about a cutting board. I can buy one off Amazon for cheap and it does its job. A hand-crafted cutting board becomes something else. I look at it every time I use it and smile, knowing the quality that went into it and knowing it’ll keep doing its job for years.</p>
+
+<p>Everything being made right now feels hollow to me, like the Tin Man from <em>The Wizard of Oz</em>. On the outside he looks sturdy and reliable: polished metal, an axe in his hands. On the inside there’s nothing there, and he’s always about to freeze up unless someone gets him oil. He spends the whole movie chasing the one thing that would make him whole, a heart. Almost 90 years later, we have the same problem. We can make things at lightning speed, but they’re hollow, almost Temu-esque versions of what we made before AI.</p>
+
+<h2>Why it’s getting harder to find</h2>
+
+<p>AI is trained to work toward the average. In a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532">2024 Science Advances study</a>, Doshi and Hauser found that writers given AI story ideas produced stories rated as more creative, better written and more enjoyable. But those AI-assisted stories were more similar to each other than stories written by humans alone. Each piece gets a little better, and all of them start to sound the same. That’s the opposite of what we used to celebrate. We championed people and projects for being the most different from the norm. Geniuses often see the world differently from the average, and when you pair that with creativity, you get something magical: classics that were ahead of their time. Van Gogh barely sold a painting while he was alive. Moby-Dick flopped when it came out and took decades to be recognized as a classic. Blade Runner bombed at the box office in 1982 and is now considered one of the great sci-fi films.</p>
+
+<p>There are caveats. The writers in the study weren’t professionals, and the AI only supplied story ideas, not the stories themselves. But that’s kind of the point. If a few AI-suggested ideas are enough to pull everyone toward the same place, imagine what happens when AI writes the whole thing.</p>
+
+<p>That’s why real quality is getting harder to find. When everyone starts from the same tools, you get the same answers back. The cheap cutting board and the polished Tin Man win on volume, and the things with a heart get buried under the average.</p>
+
+<h2>Where you can see it</h2>
+
+<p>AI was supposed to solve a lot of problems. So far, it’s mostly amplifying bad behavior.</p>
+
+<p>I’ve seen this from the inside. Early in my career I was a social media manager. I used Facebook for the PBS KIDS programs <em>Curious George</em> and <em>Arthur</em> to engage with the community and make real connections with fans. Later I grew and managed the Workhuman social media accounts, and a big part of that job was connecting with people at conferences and sharing takeaways.</p>
+
+<p>Now Facebook and Twitter are designed for engagement, shaped by politics and algorithms to piss you off. It’s exhausting. It’s no coincidence that <a href="https://www.cbsnews.com/texas/news/slop-merriam-webster-2025-word-of-the-year">Oxford University Press chose “rage bait” as its 2025 word of the year</a>.</p>
+
+<p>Take LinkedIn. People used to share genuine advice and thoughts on the world of work. Now everyone is masquerading as a thought leader, and it feels like we’re all disconnected carnival barkers yelling at the crowd for attention. AI detection company Originality AI found that <a href="https://www.fastcompany.com/91237998/how-linkedin-opened-the-door-to-ai-slop">54% of long LinkedIn posts in October 2024 showed signs of AI assistance</a>. In a later round of the study, it put the number at <a href="https://originality.ai/blog/linkedin-ai-study-engagement">81.2% of 5,000 posts from July</a> 2026. It’s still an echo chamber, but now it’s flooded with the type of people in meetings who say things like “Let’s riff off that idea” and basically restate what’s already been said.</p>
+
+<p>I can’t escape the feeling that AI has cheapened life in general. Yet there is a place where authenticity remains. Threads.</p>
+
+<p>Threads is the only social platform out there right now where I feel people can be real. If you post AI slop or come across as fake, people call you out. They call you on your bullshit (and that’s really what AI slop is: bullshit). You can AI-slop your way through life for a while, the same way you can bullshit your way through just about anything, but sooner or later, people want substance.</p>
+
+<p>The platform isn’t small, either. <a href="https://www.techrepublic.com/article/news-meta-threads-500-million-users-personalization/">Threads passed 500 million monthly active users in June 2026</a>, and <a href="https://www.techcrunch.com/2026/01/18/threads-edges-out-x-in-daily-mobile-users-new-data-shows/">Similarweb data from January</a> had it at 141.5 million daily mobile users, ahead of X’s 125 million.</p>
+
+<h2>What we lose</h2>
+
+<p>As far as we’ve come with technology, I think we’ve hit a breaking point. We don’t want to doomscroll every night. We don’t want algorithms constantly pushing us in whatever direction is most profitable. It’s too much. When you live life by an algorithm, you cheapen that life. You have to be able to live, to fail, and to struggle, so that the good parts of life are worth more.</p>
+
+<p>This next generation needs to learn how to survive on their own, not use AI as a crutch forever. And I don’t think I’m the only one who’s had enough.</p>
+
+<h2>The 2027 bet</h2>
+
+<p>So here’s my bet for 2027: we start pushing back, and authenticity and low tech get louder.</p>
+
+<p>People are already looking for a way out. In <a href="https://www.ypulse.com/newsfeed/2026/12/08/gen-zs-analog-interest-is-extending-to-the-holidays/">YPulse’s Going Analog data</a>, 68% of teens and 67% of young adults say they want brands to make more analog products. Michaels, reporting its own sales, said <a href="https://www.windowscentral.com/microsoft/windows/analog-revival-microsoft-windows">yarn accessory sales grew 40% over 2025</a>.</p>
+
+<p>I’ve been watching the second season of <em>Dark Matter</em> on Apple TV, where the characters can step into any version of reality they want. Guess where they try to build a life? An analog world with no internet. Part of the appeal is that <a href="https://www.digitaltrends.com/movies/dark-matter-season-2s-world-without-the-internet-isnt-as-dystopian-as-it-sounds/">it’s hard to be found there</a>, but it’s also a place where people actually talk to each other again, with less noise and fewer distractions.</p>
+
+<p>Closer to home, Massachusetts is about to ban cell phones in schools, and I’m all for it. The Legislature <a href="https://www.route-fifty.com/digital-government/2026/12/massachusetts-lawmakers-unanimously-vote-restrict-youth-social-media-use/417837/">passed the bill unanimously</a>, and <a href="https://www.boston25news.com/news/local/mass-lawmakers-unanimously-approve-bill-banning-cellphones-schools-restricting-social-media/4B4YRRUY3RC5FJGTOZNXHG2NDM/">the ban is expected to take effect in fall 2027</a>. That gives the next generation a real chance to learn to stand on their own, without a screen as a crutch.</p>
+
+<h2>More than average</h2>
+
+<p>What people want is something with a heart: something that moves you, makes you think, and gets you to do something. Everything else is just nice.</p>
+
+<p>We want more than average.</p>
+
+<p>That’s what I keep coming back to. The Tin Man didn’t need more polish. He needed a heart. AI can make things faster and cheaper, but it can’t give them that. That part is still up to us: the time, the care, and yes, the struggle. So in 2027, I’m betting on the hand-crafted cutting board over the cheap one, the real post over the polished one, and the people who are willing to put a little heart into what they make.</p>
+
+<p>Happy holidays!</p>
+
+<p>Mike</p>
+`,
+  },
+  {
     slug: 'superworker-super-tired',
     date: 'November 20, 2026',
     title: 'Superworker, Super Tired',
